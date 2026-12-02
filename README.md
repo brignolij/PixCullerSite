@@ -70,7 +70,7 @@ TripSweep).
 ### Releases
 
 Les liens « latest » du site pointent sur les releases de **ce** dépôt
-(`releases/latest/download/PixCuller-Desktop.zip`, `PixCuller-Desktop-Intel.zip`, `PixCuller-Windows-x64.zip` et `PixCuller-Windows-arm64.zip`) : chaque release doit porter
+(`releases/latest/download/PixCuller-Desktop.zip`, `PixCuller-Windows-x64.zip` et `PixCuller-Windows-arm64.zip`) : chaque release doit porter
 les deux zips. Les anciennes releases de `brignolij/TripSweepSite` restent en place, car `versions.json` (entrée
 `desktop.downloads`) et des liens externes y mènent encore.
 
