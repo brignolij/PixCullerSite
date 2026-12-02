@@ -63,7 +63,7 @@ FAQ_PIXCULLER = dict(
         ("PixCuller fonctionne-t-il sous Windows ?",
          "Oui : Windows 10 et 11 (64 bits). La lecture d'un iPhone nécessite l'app gratuite Apple Devices du Microsoft Store. L'application n'est pas encore signée numériquement, donc Windows SmartScreen peut afficher un avertissement au premier lancement : choisissez « Informations complémentaires » puis « Exécuter quand même »."),
         ("Quels Mac PixCuller prend-il en charge ?",
-         "Les Mac (puce Apple Silicon ou Intel) sous macOS 11 ou version ultérieure. L'application est signée et notarisée par Apple, elle s'ouvre donc sans avertissement de sécurité."),
+         "Les Mac avec puce Apple Silicon sous macOS 11 ou version ultérieure. L'application est signée et notarisée par Apple, elle s'ouvre donc sans avertissement de sécurité."),
         ("PixCuller est-il gratuit ? Y a-t-il un abonnement ?",
          "Oui, PixCuller est gratuit, sans abonnement et sans achat intégré. Parcourir, comparer, trier et supprimer est gratuit, sur un téléphone comme dans un dossier de votre ordinateur."),
         ("PixCuller envoie-t-il mes photos vers un serveur ou le cloud ?",
@@ -97,7 +97,7 @@ dict(slug="sort-iphone-photos-on-mac",
       <p>Les deux fonctionnent, mais avec des milliers de photos, vous faites toujours défiler une seule longue liste.</p>
 
       <h2>Avec PixCuller, étape par étape</h2>
-      <p><strong>1. Installez PixCuller.</strong> <a href="{mac}">Téléchargez-le gratuitement</a> : macOS 11 ou ultérieur sur Apple Silicon (ou <a href="{mac_intel}">Intel</a>), signé et notarisé par Apple.</p>
+      <p><strong>1. Installez PixCuller.</strong> <a href="{mac}">Téléchargez-le gratuitement</a> : macOS 11 ou ultérieur sur Apple Silicon, signé et notarisé par Apple.</p>
       <p><strong>2. Branchez l'iPhone.</strong> Connectez-le avec un câble USB, déverrouillez-le et touchez « Se fier ».</p>
       <p><strong>3. Triez voyage par voyage.</strong> La vue Voyages regroupe votre pellicule par date et par lieu et indique la place prise par chaque voyage. Commencez par le plus lourd.</p>
       <p><strong>4. Comparez et marquez.</strong> Les photos similaires portent un badge : ouvrez-en jusqu'à six côte à côte, gardez la meilleure et marquez les autres, ainsi que les captures d'écran et les grosses vidéos inutiles.</p>
@@ -172,7 +172,7 @@ dict(slug="free-up-iphone-from-mac-or-pc",
 
       <h2>Ce qu'il vous faut</h2>
       <ul>
-        <li>Un Mac (Apple Silicon ou Intel, macOS 11 ou ultérieur) ou un PC Windows 10/11.</li>
+        <li>Un Mac (Apple Silicon, macOS 11 ou ultérieur) ou un PC Windows 10/11.</li>
         <li>Un câble USB. Sous Windows, aussi l'app gratuite Apple Devices du Microsoft Store.</li>
         <li><a href="{pc}">PixCuller</a>, gratuit sur les deux systèmes.</li>
         <li>Pour supprimer depuis l'iPhone : Photos iCloud désactivé et, sur un Mac, macOS 27 ou ultérieur. Sous macOS 26 ou antérieur, PixCuller affiche et trie toujours les photos, et vous les supprimez dans l'app Photos de l'iPhone.</li>
@@ -229,7 +229,7 @@ dict(slug="find-duplicate-photos-on-mac",
       </ul>
 
       <h2>Avec PixCuller, étape par étape</h2>
-      <p><strong>1. Installez PixCuller.</strong> <a href="{mac}">Téléchargez-le gratuitement</a> : macOS 11 ou ultérieur sur Apple Silicon (ou <a href="{mac_intel}">Intel</a>), signé et notarisé par Apple.</p>
+      <p><strong>1. Installez PixCuller.</strong> <a href="{mac}">Téléchargez-le gratuitement</a> : macOS 11 ou ultérieur sur Apple Silicon, signé et notarisé par Apple.</p>
       <p><strong>2. Ouvrez le dossier.</strong> Cliquez sur « Ouvrir un dossier », ou glissez un dossier sur la fenêtre. Les sous-dossiers sont inclus, les disques externes aussi.</p>
       <p><strong>3. Regardez les badges.</strong> PixCuller compare le contenu des photos, pas leurs noms : les copies exactes, les rafales et les prises quasi identiques portent le même badge « ≈ N ».</p>
       <p><strong>4. Gardez la meilleure.</strong> Ouvrez un groupe pour comparer jusqu'à six photos côte à côte, gardez la plus nette et marquez les autres.</p>

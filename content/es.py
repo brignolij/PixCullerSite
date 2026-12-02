@@ -63,7 +63,7 @@ FAQ_PIXCULLER = dict(
         ("¿Funciona PixCuller en Windows?",
          "Sí: Windows 10 y 11 (64 bits). Para leer un iPhone hace falta la app gratuita Apple Devices de Microsoft Store. La app todavía no está firmada digitalmente, así que Windows SmartScreen puede mostrar una advertencia la primera vez que la abras: elige « Más información » y luego « Ejecutar de todas formas »."),
         ("¿Qué Mac admite PixCuller?",
-         "Mac (Apple Silicon o Intel) con macOS 11 o posterior. La app está firmada y notarizada por Apple, así que se abre sin ninguna advertencia de seguridad."),
+         "Mac con Apple Silicon y macOS 11 o posterior. La app está firmada y notarizada por Apple, así que se abre sin ninguna advertencia de seguridad."),
         ("¿PixCuller es gratis? ¿Hay suscripción?",
          "Sí, PixCuller es gratis, sin suscripción y sin compras dentro de la app. Explorar, comparar, ordenar y borrar es gratis, tanto en un móvil como en una carpeta de tu ordenador."),
         ("¿PixCuller envía mis fotos a un servidor o a la nube?",
@@ -97,7 +97,7 @@ dict(slug="sort-iphone-photos-on-mac",
       <p>Las dos funcionan, pero con miles de fotos sigues desplazándote por una única lista larga.</p>
 
       <h2>Con PixCuller, paso a paso</h2>
-      <p><strong>1. Instala PixCuller.</strong> <a href="{mac}">Descárgalo gratis</a>: macOS 11 o posterior en Apple Silicon (o <a href="{mac_intel}">Intel</a>), firmado y notarizado por Apple.</p>
+      <p><strong>1. Instala PixCuller.</strong> <a href="{mac}">Descárgalo gratis</a>: macOS 11 o posterior en Apple Silicon, firmado y notarizado por Apple.</p>
       <p><strong>2. Conecta el iPhone.</strong> Conéctalo con un cable USB, desbloquéalo y toca Confiar.</p>
       <p><strong>3. Ordena viaje a viaje.</strong> La vista Viajes agrupa el carrete por fecha y lugar y muestra el espacio que ocupa cada viaje. Empieza por el más pesado.</p>
       <p><strong>4. Compara y marca.</strong> Las fotos parecidas llevan una insignia: abre hasta seis lado a lado, quédate con la mejor y marca el resto, junto con capturas de pantalla y vídeos grandes que no necesites.</p>
@@ -172,7 +172,7 @@ dict(slug="free-up-iphone-from-mac-or-pc",
 
       <h2>Qué necesitas</h2>
       <ul>
-        <li>Un Mac (Apple Silicon o Intel, macOS 11 o posterior) o un PC con Windows 10/11.</li>
+        <li>Un Mac (Apple Silicon, macOS 11 o posterior) o un PC con Windows 10/11.</li>
         <li>Un cable USB. En Windows, además, la app gratuita Apple Devices de Microsoft Store.</li>
         <li><a href="{pc}">PixCuller</a>, gratuito para ambos sistemas.</li>
         <li>Para borrar desde el iPhone: Fotos en iCloud desactivado y, en un Mac, macOS 27 o posterior. Con macOS 26 o anterior, PixCuller sigue mostrando y ordenando las fotos, y las borras en la app Fotos del iPhone.</li>
@@ -229,7 +229,7 @@ dict(slug="find-duplicate-photos-on-mac",
       </ul>
 
       <h2>Con PixCuller, paso a paso</h2>
-      <p><strong>1. Instala PixCuller.</strong> <a href="{mac}">Descárgalo gratis</a>: macOS 11 o posterior en Apple Silicon (o <a href="{mac_intel}">Intel</a>), firmado y notarizado por Apple.</p>
+      <p><strong>1. Instala PixCuller.</strong> <a href="{mac}">Descárgalo gratis</a>: macOS 11 o posterior en Apple Silicon, firmado y notarizado por Apple.</p>
       <p><strong>2. Abre la carpeta.</strong> Pulsa « Abrir carpeta » o arrastra una carpeta a la ventana. Se incluyen las subcarpetas y también los discos externos.</p>
       <p><strong>3. Mira las insignias.</strong> PixCuller compara el contenido de las fotos, no sus nombres: las copias exactas, las ráfagas y las tomas casi idénticas llevan la misma insignia «≈ N».</p>
       <p><strong>4. Quédate con la mejor.</strong> Abre un grupo para comparar hasta seis fotos lado a lado, conserva la más nítida y marca el resto.</p>

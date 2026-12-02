@@ -9,7 +9,7 @@
 ## Pages
 
 - [PixCuller home](https://pixculler.idealy.ch/): sort and bulk-delete iPhone and Android photos from a Mac or Windows PC (iPhone and Android by USB cable, deleted directly over USB).
-- [Download PixCuller for Mac](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip): free, signed and notarized by Apple, macOS 11+ on Apple Silicon ([Intel Macs](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop-Intel.zip)).
+- [Download PixCuller for Mac](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip): free, signed and notarized by Apple, macOS 11+ on Apple Silicon.
 - [PixCuller on the Microsoft Store](https://apps.microsoft.com/detail/9n6wv393b3pl): the Windows app, installed from the Store.
 - [Download PixCuller for Windows](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip): free, Windows 10/11 (64-bit; [ARM64 build](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip)); reading an iPhone needs the free Apple Devices app. Not code-signed yet, so SmartScreen may warn on first launch.
 - [PixCuller FAQ](https://pixculler.idealy.ch/faq.html): questions and answers.
