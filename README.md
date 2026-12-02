@@ -6,8 +6,8 @@ photos on your computer, and never modifies your originals. It runs 100% on your
 
 **Website: [pixculler.idealy.ch](https://pixculler.idealy.ch/)** · [Français](https://pixculler.idealy.ch/fr/) · [Italiano](https://pixculler.idealy.ch/it/) · [Deutsch](https://pixculler.idealy.ch/de/) · [Español](https://pixculler.idealy.ch/es/)
 
-- **Mac:** [download PixCuller for Mac](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip). Free, macOS 11+ on Apple Silicon, signed and notarized by Apple.
-- **Windows:** [get it from the Microsoft Store](https://apps.microsoft.com/detail/9n6wv393b3pl) or [download the zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip). Free, Windows 10/11 (64-bit). Reading an iPhone needs the free Apple Devices app from the Microsoft Store. The zip is not code-signed yet, so SmartScreen may warn on first launch.
+- **Mac:** [download PixCuller for Mac](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip). Free, macOS 11+ on Apple Silicon ([Intel Macs](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop-Intel.zip) too), signed and notarized by Apple.
+- **Windows:** [get it from the Microsoft Store](https://apps.microsoft.com/detail/9n6wv393b3pl) or [download the zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip). Free, Windows 10/11 (64-bit; [ARM64 zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip)). Reading an iPhone needs the free Apple Devices app from the Microsoft Store. The zip is not code-signed yet, so SmartScreen may warn on first launch.
 - **Phones:** an iPhone or an Android phone connects by USB cable, with nothing to install on the phone, and PixCuller deletes its photos directly over the cable (permanent on the phone, with a 30-day copy kept on the computer by default). Deleting on an iPhone, and reading an Android phone at all, need macOS 27 or later on a Mac; any Windows 10/11 PC works. Deleting on an iPhone also needs iCloud Photos turned off. PixCuller needs no other app.
 - [FAQ](https://pixculler.idealy.ch/faq.html) · [Guides](https://pixculler.idealy.ch/blog.html) · [Privacy policy](https://pixculler.idealy.ch/privacy.html)
 
@@ -70,7 +70,7 @@ TripSweep).
 ### Releases
 
 Les liens « latest » du site pointent sur les releases de **ce** dépôt
-(`releases/latest/download/PixCuller-Desktop.zip` et `PixCuller-Windows-x64.zip`) : chaque release doit porter
+(`releases/latest/download/PixCuller-Desktop.zip`, `PixCuller-Desktop-Intel.zip`, `PixCuller-Windows-x64.zip` et `PixCuller-Windows-arm64.zip`) : chaque release doit porter
 les deux zips. Les anciennes releases de `brignolij/TripSweepSite` restent en place, car `versions.json` (entrée
 `desktop.downloads`) et des liens externes y mènent encore.
 

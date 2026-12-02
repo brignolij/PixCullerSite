@@ -63,7 +63,7 @@ FAQ_PIXCULLER = dict(
         ("Does PixCuller work on Windows?",
          "Yes: Windows 10 and 11 (64-bit). Reading an iPhone requires the free Apple Devices app from the Microsoft Store. The app is not code-signed yet, so Windows SmartScreen may show a warning on first launch: choose “More info” then “Run anyway”."),
         ("Which Macs does PixCuller support?",
-         "Macs with Apple Silicon running macOS 11 or later. The app is signed and notarized by Apple, so it opens without a security warning."),
+         "Macs (Apple Silicon or Intel) running macOS 11 or later. The app is signed and notarized by Apple, so it opens without a security warning."),
         ("Is PixCuller free? Is there a subscription?",
          "Yes, PixCuller is free, with no subscription and no in-app purchase. Browsing, comparing, sorting and deleting are free, on a phone as in a folder on your computer."),
         ("Does PixCuller send my photos to a server or the cloud?",
@@ -97,7 +97,7 @@ dict(slug="sort-iphone-photos-on-mac",
       <p>Both work, but with thousands of photos you are still scrolling one long list.</p>
 
       <h2>With PixCuller, step by step</h2>
-      <p><strong>1. Install PixCuller.</strong> <a href="{mac}">Download it for free</a>: macOS 11 or later on Apple Silicon, signed and notarized by Apple.</p>
+      <p><strong>1. Install PixCuller.</strong> <a href="{mac}">Download it for free</a>: macOS 11 or later on Apple Silicon (or <a href="{mac_intel}">Intel</a>), signed and notarized by Apple.</p>
       <p><strong>2. Plug in the iPhone.</strong> Connect it with a USB cable, unlock it and tap Trust.</p>
       <p><strong>3. Sort trip by trip.</strong> The Trips view groups your camera roll by date and place and shows the space each trip takes. Start with the heaviest.</p>
       <p><strong>4. Compare and mark.</strong> Similar photos carry a badge: open up to six side by side, keep the best and mark the rest, along with screenshots and big videos you don't need.</p>
@@ -124,7 +124,7 @@ dict(slug="sort-iphone-photos-on-pc",
 
       <h2>With PixCuller, step by step</h2>
       <p><strong>1. Install Apple Devices.</strong> Get the free Apple Devices app from the Microsoft Store: Windows needs it to read an iPhone.</p>
-      <p><strong>2. Install PixCuller.</strong> Get it from the Microsoft Store or <a href="{win}">download it for free</a> (Windows 10/11, 64-bit). The download is not code-signed yet, so SmartScreen may warn on first launch.</p>
+      <p><strong>2. Install PixCuller.</strong> Get it from the Microsoft Store or <a href="{win}">download it for free</a> (Windows 10/11, 64-bit; <a href="{win_arm}">ARM64</a>). The download is not code-signed yet, so SmartScreen may warn on first launch.</p>
       <p><strong>3. Plug in the iPhone.</strong> Connect it with a USB cable, unlock it and tap Trust.</p>
       <p><strong>4. Sort trip by trip.</strong> The Trips view groups your camera roll by date and place and shows the space each trip takes. Start with the heaviest.</p>
       <p><strong>5. Compare, mark, delete.</strong> Similar photos carry a badge: compare up to six side by side, keep the best and mark the rest. With iCloud Photos off, PixCuller deletes them directly over the USB cable. The deletion is permanent on the iPhone (no “Recently Deleted”), but by default PixCuller keeps a copy of each deleted item on your PC for 30 days, in a “PixCuller Trash” folder in Pictures. If iCloud Photos is on, turn it off (Settings > [your name] > iCloud > Photos) or delete in the iPhone's Photos app.</p>
@@ -172,7 +172,7 @@ dict(slug="free-up-iphone-from-mac-or-pc",
 
       <h2>What you need</h2>
       <ul>
-        <li>A Mac (Apple Silicon, macOS 11+) or a Windows 10/11 PC.</li>
+        <li>A Mac (Apple Silicon or Intel, macOS 11+) or a Windows 10/11 PC.</li>
         <li>A USB cable. On Windows, also the free Apple Devices app from the Microsoft Store.</li>
         <li><a href="{pc}">PixCuller</a>, free for both systems.</li>
         <li>For deleting from the iPhone: iCloud Photos turned off and, on a Mac, macOS 27 or later. On macOS 26 or earlier, PixCuller still shows and sorts the photos, and you delete them in the iPhone's Photos app.</li>
@@ -229,7 +229,7 @@ dict(slug="find-duplicate-photos-on-mac",
       </ul>
 
       <h2>With PixCuller, step by step</h2>
-      <p><strong>1. Install PixCuller.</strong> <a href="{mac}">Download it for free</a>: macOS 11 or later on Apple Silicon, signed and notarized by Apple.</p>
+      <p><strong>1. Install PixCuller.</strong> <a href="{mac}">Download it for free</a>: macOS 11 or later on Apple Silicon (or <a href="{mac_intel}">Intel</a>), signed and notarized by Apple.</p>
       <p><strong>2. Open the folder.</strong> Click Open folder, or drop a folder onto the window. Subfolders are included, and so are external drives.</p>
       <p><strong>3. Look at the badges.</strong> PixCuller compares the content of the photos, not their names: exact copies, bursts and near-identical shots get the same “≈ N” badge.</p>
       <p><strong>4. Keep the best one.</strong> Open a group to compare up to six photos side by side, keep the sharpest and mark the rest.</p>
@@ -255,7 +255,7 @@ dict(slug="find-duplicate-photos-on-windows",
       </ul>
 
       <h2>With PixCuller, step by step</h2>
-      <p><strong>1. Install PixCuller.</strong> Get it for free <a href="{win}">for Windows 10 or 11</a> (64-bit), or from the Microsoft Store.</p>
+      <p><strong>1. Install PixCuller.</strong> Get it for free <a href="{win}">for Windows 10 or 11</a> (64-bit; <a href="{win_arm}">ARM64</a>), or from the Microsoft Store.</p>
       <p><strong>2. Open the folder.</strong> Click Open folder, or drop a folder onto the window. Subfolders and external drives are included.</p>
       <p><strong>3. Look at the badges.</strong> PixCuller compares what the photos show, not their file names: exact copies, bursts and near-identical shots get the same “≈ N” badge.</p>
       <p><strong>4. Keep the best one.</strong> Compare up to six photos side by side, keep the sharpest, mark the rest.</p>

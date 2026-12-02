@@ -40,6 +40,9 @@ PIXCULLER_DOWNLOAD_URL = "https://github.com/brignolij/PixCullerSite/releases/la
 # files, otherwise one of the two links 404s (`gh release upload <tag> dist/PixCuller-Windows-x64.zip`).
 MS_STORE_URL = "https://apps.microsoft.com/detail/9n6wv393b3pl"
 PIXCULLER_WINDOWS_DOWNLOAD_URL = "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip"
+# Mac Intel and Windows ARM64 builds (since 1.15.0): same rule, every release must carry all four zips.
+PIXCULLER_MAC_INTEL_DOWNLOAD_URL = "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop-Intel.zip"
+PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL = "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip"
 # Pricing section (PixCuller is free) on the home page and in llms.txt. False hides the section.
 SHOW_PRICING = True
 
@@ -772,12 +775,19 @@ def render_pixculler_home(lang):
         {d['subtitle']}
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="{PIXCULLER_DOWNLOAD_URL}" rel="noopener">{d['cta_download']}</a>
+        <details class="dl-menu">
+          <summary class="btn btn-primary">{d['cta_download']} <span aria-hidden="true">▾</span></summary>
+          <div class="dl-options">
+            <a href="{PIXCULLER_DOWNLOAD_URL}" rel="noopener">Apple Silicon (M1, M2, M3…)</a>
+            <a href="{PIXCULLER_MAC_INTEL_DOWNLOAD_URL}" rel="noopener">Intel</a>
+          </div>
+        </details>
         <details class="dl-menu">
           <summary class="btn btn-primary">{d['cta_download_windows']} <span aria-hidden="true">▾</span></summary>
           <div class="dl-options">
             <a href="{MS_STORE_URL}" target="_blank" rel="noopener">{d['dl_store']}</a>
-            <a href="{PIXCULLER_WINDOWS_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']}</a>
+            <a href="{PIXCULLER_WINDOWS_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']} (x64)</a>
+            <a href="{PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']} (ARM64)</a>
           </div>
         </details>
       </div>
@@ -848,7 +858,8 @@ APPLE_META = {"pixculler": ""}
 
 def link_tokens(text, lang, campaign):
     """Answers and articles write {pc} / {mac} / {win} for links; resolved per language."""
-    tokens = {"{pc}": home_url("pixculler", lang), "{mac}": PIXCULLER_DOWNLOAD_URL, "{win}": PIXCULLER_WINDOWS_DOWNLOAD_URL}
+    tokens = {"{pc}": home_url("pixculler", lang), "{mac}": PIXCULLER_DOWNLOAD_URL, "{win}": PIXCULLER_WINDOWS_DOWNLOAD_URL,
+              "{mac_intel}": PIXCULLER_MAC_INTEL_DOWNLOAD_URL, "{win_arm}": PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL}
     for k, v in tokens.items():
         text = text.replace(k, v)
     # {post:<slug>} links to one of the current product's articles.
@@ -1148,9 +1159,9 @@ LLMS_SUMMARY = '''> PixCuller is a free desktop app for macOS and Windows that s
 def llms_pages():
     own = [
         f"- [PixCuller home]({page_url('en', 'index.html')}): sort and bulk-delete iPhone and Android photos from a Mac or Windows PC (iPhone and Android by USB cable, deleted directly over USB).",
-        f"- [Download PixCuller for Mac]({PIXCULLER_DOWNLOAD_URL}): free, signed and notarized by Apple, macOS 11+ on Apple Silicon.",
+        f"- [Download PixCuller for Mac]({PIXCULLER_DOWNLOAD_URL}): free, signed and notarized by Apple, macOS 11+ on Apple Silicon ([Intel Macs]({PIXCULLER_MAC_INTEL_DOWNLOAD_URL})).",
         f"- [PixCuller on the Microsoft Store]({MS_STORE_URL}): the Windows app, installed from the Store.",
-        f"- [Download PixCuller for Windows]({PIXCULLER_WINDOWS_DOWNLOAD_URL}): free, Windows 10/11 (64-bit); reading an iPhone needs the free Apple Devices app. Not code-signed yet, so SmartScreen may warn on first launch.",
+        f"- [Download PixCuller for Windows]({PIXCULLER_WINDOWS_DOWNLOAD_URL}): free, Windows 10/11 (64-bit; [ARM64 build]({PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL})); reading an iPhone needs the free Apple Devices app. Not code-signed yet, so SmartScreen may warn on first launch.",
     ]
     posts = [f"- [{p['h1']}]({page_url('en', 'blog-' + p['slug'] + '.html')}): {p['desc']}" for p in blog_posts("en")]
     return own + [f"- [{SITES[SITE]['brand']} FAQ]({page_url('en', 'faq.html')}): questions and answers.",
