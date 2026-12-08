@@ -1084,7 +1084,9 @@ def render_blog_post(lang, p):
     </article>
 ''' + blog_foot(lang))
 
-LASTMOD = "2026-11-16"
+# Real last-change date per page (git date of the last commit that touched the page). Update a date only when
+# the page text really changes, never on a plain rebuild.
+PAGE_DATES = {"index.html": "2026-12-02", "faq.html": "2026-12-02", "blog.html": "2026-11-18", "privacy.html": "2026-11-17"}
 
 # Per-article (published, modified). Never tie these to LASTMOD: a date that moves on every rebuild reads
 # as fake freshness to search engines. Bump "modified" only when an article's text really changes.
@@ -1092,17 +1094,17 @@ POST_DATES = {
     "free-up-iphone-storage": ("2026-11-03", "2026-11-03"),
     "delete-duplicate-photos-iphone": ("2026-11-03", "2026-11-03"),
     "clean-up-vacation-photos": ("2026-11-03", "2026-11-03"),
-    "sort-photos-on-computer": ("2026-11-03", "2026-11-16"),
-    "free-up-iphone-from-mac-or-pc": ("2026-11-03", "2026-11-16"),
-    "compare-similar-photos-keep-the-best": ("2026-11-03", "2026-11-16"),
-    "sort-iphone-photos-on-mac": ("2026-11-05", "2026-11-16"),
-    "sort-iphone-photos-on-pc": ("2026-11-05", "2026-11-16"),
-    "find-duplicate-photos-on-mac": ("2026-11-10", "2026-11-10"),
-    "find-duplicate-photos-on-windows": ("2026-11-10", "2026-11-10"),
-    "sort-photo-folder-external-drive": ("2026-11-10", "2026-11-10"),
-    "sort-android-photos-on-mac": ("2026-11-10", "2026-11-16"),
-    "sort-android-photos-on-pc": ("2026-11-10", "2026-11-16"),
-    "free-up-android-from-mac-or-pc": ("2026-11-10", "2026-11-16"),
+    "sort-photos-on-computer": ("2026-11-03", "2026-11-18"),
+    "free-up-iphone-from-mac-or-pc": ("2026-11-03", "2026-12-02"),
+    "compare-similar-photos-keep-the-best": ("2026-11-03", "2026-11-18"),
+    "sort-iphone-photos-on-mac": ("2026-11-05", "2026-12-02"),
+    "sort-iphone-photos-on-pc": ("2026-11-05", "2026-12-02"),
+    "find-duplicate-photos-on-mac": ("2026-11-10", "2026-12-02"),
+    "find-duplicate-photos-on-windows": ("2026-11-10", "2026-12-02"),
+    "sort-photo-folder-external-drive": ("2026-11-10", "2026-11-18"),
+    "sort-android-photos-on-mac": ("2026-11-10", "2026-11-18"),
+    "sort-android-photos-on-pc": ("2026-11-10", "2026-11-18"),
+    "free-up-android-from-mac-or-pc": ("2026-11-10", "2026-11-18"),
     "free-up-android-storage": ("2026-11-10", "2026-11-10"),
     "delete-duplicate-photos-android": ("2026-11-10", "2026-11-10"),
 }
@@ -1124,7 +1126,7 @@ def site_pages():
     return ["index.html", "faq.html", "blog.html"] + [f"blog-{p['slug']}.html" for p in blog_posts("en")] + ["privacy.html"]
 
 def sitemap_entry(page):
-    lastmod = POST_DATES[page[5:-5]][1] if page.startswith("blog-") else LASTMOD
+    lastmod = POST_DATES[page[5:-5]][1] if page.startswith("blog-") and page != "blog.html" else PAGE_DATES[page]
     urls = []
     for lang in LANGS:
         alt_links = "\n".join(
