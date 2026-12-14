@@ -1,15 +1,13 @@
 # PixCuller
 
-Sort your iPhone or Android photos on a Mac or Windows PC: your camera roll grouped by trip, similar shots compared
-side by side (up to six at once) and hundreds of photos deleted in a few clicks. PixCuller also sorts any folder of
-photos on your computer, and never modifies your originals. It runs 100% on your devices: no account, no cloud, no upload.
+**See your iPhone or Android photos full size on your Mac or PC, then sort them.** Plug in a USB cable and the camera roll opens large on your computer screen, where you can really judge each shot. PixCuller then groups the photos by trip, shows similar shots side by side (up to six at once) and deletes what you mark in a few clicks, on the phone itself. It also sorts any folder or external drive, and never modifies your originals. Free, no account, no cloud, no upload.
 
-**Website: [pixculler.idealy.ch](https://pixculler.idealy.ch/)** · [Français](https://pixculler.idealy.ch/fr/) · [Italiano](https://pixculler.idealy.ch/it/) · [Deutsch](https://pixculler.idealy.ch/de/) · [Español](https://pixculler.idealy.ch/es/)
+**Website: [pixculler.idealy.ch](https://pixculler.idealy.ch/)** · [Français](https://pixculler.idealy.ch/fr/)
 
-- **Mac:** [download PixCuller for Mac](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip). Free, macOS 11+ on Apple Silicon, signed and notarized by Apple.
-- **Windows:** [get it from the Microsoft Store](https://apps.microsoft.com/detail/9n6wv393b3pl) or [download the zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip). Free, Windows 10/11 (64-bit; [ARM64 zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip)). Reading an iPhone needs the free Apple Devices app from the Microsoft Store. The zip is not code-signed yet, so SmartScreen may warn on first launch.
-- **Phones:** an iPhone or an Android phone connects by USB cable, with nothing to install on the phone, and PixCuller deletes its photos directly over the cable (permanent on the phone, with a 30-day copy kept on the computer by default). Deleting on an iPhone, and reading an Android phone at all, need macOS 27 or later on a Mac; any Windows 10/11 PC works. Deleting on an iPhone also needs iCloud Photos turned off. PixCuller needs no other app.
-- [FAQ](https://pixculler.idealy.ch/faq.html) · [Guides](https://pixculler.idealy.ch/blog.html) · [Privacy policy](https://pixculler.idealy.ch/privacy.html)
+- **Mac (Apple Silicon):** [download PixCuller for Mac](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip). Free, signed and notarized by Apple.
+- **Windows 10/11:** [get it from the Microsoft Store](https://apps.microsoft.com/detail/9n6wv393b3pl) or [download the zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip) (64-bit; [ARM64 zip](https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip)). Reading an iPhone needs the free Apple Devices app from the Microsoft Store. The zip is not code-signed yet, so SmartScreen may warn on first launch.
+- **Phones:** an iPhone or an Android phone connects with a USB cable, with nothing to install on the phone. PixCuller deletes photos directly over the cable (permanent on the phone, with a 30-day copy kept on the computer by default). Deleting on an iPhone needs iCloud Photos turned off. The app tells you at launch if your computer needs an update.
+- [FAQ](https://pixculler.idealy.ch/faq.html) · [Guides](https://pixculler.idealy.ch/blog.html) · [Privacy policy](https://pixculler.idealy.ch/privacy.html) · [About](https://pixculler.idealy.ch/about.html)
 
 This repository holds the PixCuller website (published by GitHub Pages) and the
 [PixCuller releases](https://github.com/brignolij/PixCullerSite/releases). The app's source code is not here.
