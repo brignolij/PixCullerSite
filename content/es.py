@@ -121,99 +121,6 @@ dict(slug="sort-iphone-photos-on-mac-or-pc",
         <li>PixCuller nunca modifica tus originales y solo borra lo que confirmas.</li>
         <li>PixCuller es gratis, y ordenar una carpeta de fotos que ya está en el ordenador nunca tiene límite.</li>
       </ul>"""),
-dict(slug="sort-photos-on-computer",
-     title="Cómo ordenar miles de fotos más rápido en un Mac o PC, y borrar lo que sobra",
-     desc="Ordena miles de fotos en una pantalla grande, mucho más rápido que en el móvil, y borra lo que sobra para liberar espacio en una sola sesión.",
-     h1="Cómo ordenar miles de fotos más rápido en un Mac o un PC, y borrar lo que sobra",
-     body="""      <p class="answer">Sí: en un ordenador puedes ordenar miles de fotos en una sola sesión, porque ves más a la vez, seleccionas con el ratón y comparas lado a lado. Con PixCuller, gratis en Mac y Windows, agrupas por viaje y borras lo que sobra para liberar espacio, con una copia de 30 días en tu ordenador si borras desde un móvil.</p>
-
-      <p>Si tu carrete tiene diez mil fotos, ordenarlas en la pantalla del móvil es un proyecto que nunca acabarás. En un ordenador puede ser cosa de una tarde. Aquí te explico por qué y un método que funciona.</p>
-
-      <h2>Por qué un ordenador es más rápido</h2>
-      <ul>
-        <li><strong>Más en pantalla:</strong> decenas de fotos a la vez en lugar de un puñado.</li>
-        <li><strong>Selección precisa:</strong> un ratón y un teclado seleccionan cientos de fotos en segundos.</li>
-        <li><strong>Comparación de verdad:</strong> fotos parecidas una junto a otra, a un tamaño en el que se ven el enfoque y las expresiones.</li>
-      </ul>
-
-      <h2>Un método que funciona</h2>
-      <p><strong>1. Agrupa por viaje.</strong> Ordenar por fecha y lugar divide la biblioteca en partes manejables. Empieza por el viaje que más espacio ocupa.</p>
-      {shot:trips|Vista Viajes de PixCuller con la biblioteca agrupada por viaje y el espacio de cada uno}
-      <p><strong>2. Elimina las casi copias.</strong> Compara cada grupo de tomas parecidas, conserva la mejor y marca el resto.</p>
-      {shot:compare|Comparación de varias fotos parecidas lado a lado en PixCuller}
-      <p><strong>3. Filtra el ruido.</strong> Oculta los lugares que no te interesan (casa, trabajo) para que los viajes de verdad destaquen, y filtra por tamaño para encontrar los archivos pesados.</p>
-      <p><strong>4. Borra de una vez.</strong> Marca cientos de fotos y confirma una sola vez.</p>
-
-      <h2>PixCuller hace justo esto</h2>
-      <p><a href="{pc}">PixCuller</a> es una app de escritorio gratuita para Mac y Windows. Su vista Viajes agrupa la biblioteca por viaje y muestra el espacio que ocupa cada uno, las fotos parecidas llevan una insignia y puedes comparar hasta seis lado a lado. Lee un iPhone o un móvil Android por un cable USB, o cualquier carpeta de tu ordenador, funciona 100 % en el dispositivo y nunca modifica tus originales.</p>
-      <p>En un móvil, PixCuller borra directamente por el cable USB, desde un Mac o un PC con Windows 10/11 (con Fotos en iCloud desactivado en un iPhone). El borrado es definitivo en el móvil, con una copia que se guarda por defecto 30 días en tu ordenador. En una carpeta, los archivos van a la Papelera. Ordenar nunca tiene límite.</p>
-
-      <h2>Consejos para una sesión larga</h2>
-      <ul>
-        <li>Trabaja viaje por viaje, sin recorrer toda la biblioteca.</li>
-        <li>Decide rápido: si dos tomas se parecen, conserva una.</li>
-        <li>Borra al final de cada viaje, para que se note el avance.</li>
-      </ul>"""),
-dict(slug="free-up-iphone-from-mac-or-pc",
-     title="Cómo ordenar y borrar fotos para liberar espacio en el iPhone desde un Mac o PC",
-     desc="Conecta tu iPhone, ordena las fotos en una pantalla grande y borra lo que no necesitas para liberar espacio, sin iCloud y sin enviar nada a internet.",
-     h1="Cómo ordenar y borrar fotos para liberar espacio en el iPhone desde un Mac o un PC con Windows",
-     body="""      <p class="answer">Sí: conecta el iPhone por USB, ordena las fotos en PixCuller y bórralas desde tu Mac o tu PC con Windows, siempre que Fotos en iCloud esté desactivado. El borrado es inmediato y definitivo en el iPhone, pero PixCuller guarda por defecto una copia de 30 días en tu ordenador.</p>
-
-      <p>Limpiar un iPhone lleno desde el propio iPhone es tedioso. Desde un ordenador ves muchas más fotos a la vez y decides más rápido. Este es el proceso completo.</p>
-
-      <h2>Qué necesitas</h2>
-      <ul>
-        <li>Un Mac (Apple Silicon) o un PC con Windows 10/11.</li>
-        <li>Un cable USB. En Windows, además, la app gratuita Apple Devices de Microsoft Store.</li>
-        <li><a href="{pc}">PixCuller</a>, gratuito para ambos sistemas.</li>
-        <li>Para borrar desde el iPhone: Fotos en iCloud desactivado.</li>
-      </ul>
-
-      <h2>Paso a paso</h2>
-      <p><strong>1. Conecta y confía.</strong> Conecta el iPhone, desbloquéalo y toca Confiar.</p>
-      <p><strong>2. Abre la vista Viajes.</strong> PixCuller agrupa tu carrete por viaje y muestra el espacio que ocupa cada uno.</p>
-      {shot:trips|Vista Viajes de PixCuller con el espacio que ocupa cada viaje del iPhone}
-      <p><strong>3. Ordena los viajes más pesados.</strong> Compara las tomas parecidas, conserva la mejor y marca el resto, además de las capturas de pantalla y los vídeos grandes que no necesites.</p>
-      <p><strong>4. Confirma el borrado.</strong> Con Fotos en iCloud desactivado, PixCuller borra las fotos directamente por el cable USB, en un Mac y en Windows. El borrado es inmediato y definitivo en el iPhone, pero por defecto PixCuller guarda durante 30 días una copia de cada elemento borrado en tu ordenador, en una carpeta « PixCuller Trash » dentro de Imágenes.</p>
-      {shot:backups|Carpeta de copias de 30 días de PixCuller con las fotos borradas del iPhone}
-      <p><strong>5. Si Fotos en iCloud está activado.</strong> PixCuller rechaza el borrado: desactiva Fotos en iCloud (Ajustes > [tu nombre] > iCloud > Fotos) o borra en la app Fotos del iPhone.</p>
-
-      <h2>¿Es seguro?</h2>
-      <p>Sí: tus fotos se quedan en tus dispositivos, sin cuenta, sin nube y sin subir nada. PixCuller solo lee tus fotos hasta que tú confirmas. Un borrado es definitivo en el iPhone, pero por defecto queda una copia 30 días en tu ordenador.</p>
-
-
-      <h2>En Windows</h2>
-      <p>Los pasos son los mismos en Windows 10 y 11. Instala primero la app gratuita Apple Devices de Microsoft Store, para que PixCuller pueda leer el iPhone. La app todavía no está firmada digitalmente, así que SmartScreen puede mostrar una advertencia la primera vez que la abras.</p>"""),
-dict(slug="compare-similar-photos-keep-the-best",
-     title="Cómo ordenar y comparar fotos parecidas, quedarte con la mejor y borrar el resto",
-     desc="Una rutina sencilla para ordenar fotos casi idénticas: elige la mejor toma en una pantalla grande, borra el resto y libera espacio.",
-     h1="Cómo ordenar y comparar fotos parecidas, quedarte con la mejor y borrar el resto",
-     body="""      <p class="answer">Sí: compara hasta seis fotos parecidas lado a lado en la pantalla del ordenador, quédate con la más nítida y bien encuadrada y borra el resto para liberar espacio. Con PixCuller, gratis en Mac y Windows, el borrado en un móvil es definitivo, pero guarda por defecto una copia de 30 días en tu ordenador.</p>
-
-      <p>Hiciste seis fotos del mismo momento y todas se ven bien. Elegir la mejor lleva segundos con el método adecuado, y varios minutos con el equivocado.</p>
-
-      <h2>Qué revisar, en este orden</h2>
-      <ol>
-        <li><strong>Enfoque.</strong> Haz zoom en los ojos o en el sujeto principal. Un sujeto borroso queda descartado.</li>
-        <li><strong>Expresiones.</strong> Ojos abiertos, sonrisas naturales, nadie parpadeando.</li>
-        <li><strong>Encuadre.</strong> Nada cortado, un fondo limpio, el horizonte recto.</li>
-        <li><strong>Momento.</strong> Si dos tomas están igual, quédate con la que transmita más vida.</li>
-      </ol>
-
-      <h2>Por qué importa verlas lado a lado</h2>
-      <p>Pasar de una foto a otra hace difícil ver las pequeñas diferencias. Verlas una junto a otra, al mismo tamaño, hace evidente cuál es la más nítida o la mejor encuadrada. La pantalla de un ordenador muestra hasta seis a la vez, mientras que el móvil muestra una.</p>
-      {shot:compare|Seis fotos casi idénticas comparadas lado a lado al mismo tamaño en PixCuller}
-
-      <h2>Una rutina más rápida</h2>
-      <p>Agrupa primero las fotos parecidas, para no tener que buscarlas en la biblioteca. En cada grupo, abre la comparación, elige una y marca las demás. Decides en segundos, no en minutos.</p>
-
-      <h2>Hazlo con PixCuller</h2>
-      <p><a href="{pc}">PixCuller</a> muestra una insignia en las fotos parecidas, abre hasta seis lado a lado y te deja marcar el resto con un clic. Funciona con un iPhone conectado por USB o con cualquier carpeta de tu Mac o PC, sin conexión, y nunca modifica tus originales.</p>
-      {shot:review|Fotos parecidas marcadas para borrar en PixCuller, con la mejor toma conservada}
-
-      <h2>Conserva sin arrepentirte</h2>
-      <p>Cuando dudes, quédate con dos. Cuando PixCuller borra en un móvil, guarda por defecto una copia en tu ordenador durante 30 días; en una carpeta, los archivos van a la Papelera. En ambos casos aún puedes cambiar de opinión.</p>"""),
 dict(slug="find-duplicate-photos-on-mac-or-windows",
      title="Cómo ordenar y borrar fotos duplicadas y parecidas en un Mac o en Windows",
      desc="Encuentra copias exactas, ráfagas y tomas casi idénticas en tu Mac o PC, conserva la mejor, borra el resto y libera espacio.",
@@ -325,34 +232,6 @@ dict(slug="sort-android-photos-on-mac-or-pc",
         <li>En Windows, borrar desde el Explorador de archivos es definitivo y no guarda ninguna copia; PixCuller guarda por defecto la copia de 30 días en el PC.</li>
         <li>PixCuller es gratis, sin suscripción, y ordenar una carpeta del ordenador funciona igual.</li>
         <li>¿Tienes también un iPhone? También se conecta al ordenador con un cable USB.</li>
-      </ul>"""),
-dict(slug="free-up-android-from-mac-or-pc",
-     title="Cómo ordenar y borrar fotos para liberar espacio en Android desde un Mac o un PC",
-     desc="Conecta tu móvil Android por USB, ordena las fotos en una pantalla grande y borra lo que no necesitas para liberar espacio, sin pagar Google One.",
-     h1="Cómo ordenar y borrar fotos para liberar espacio en tu móvil Android desde un Mac o un PC",
-     body="""      <p class="answer">Sí: conecta el móvil por USB y ordena y borra fotos y vídeos con PixCuller desde un Mac o un PC con Windows, sin comprar más almacenamiento en la nube. El borrado es inmediato y definitivo en el móvil, pero por defecto queda una copia de 30 días en tu ordenador.</p>
-
-      <p>Cuando un móvil Android se queda sin espacio, casi siempre la causa son las fotos y los vídeos. Limpiarlos en una pantalla pequeña es lento. Desde un ordenador ves más a la vez y decides más rápido, sin comprar más almacenamiento en la nube.</p>
-
-      <h2>Por qué ayuda un ordenador</h2>
-      <p>Una pantalla grande muestra decenas de fotos a la vez, un ratón selecciona cientos en segundos y comparar tomas casi idénticas lado a lado es mucho más fácil que ir deslizando de una a otra. Un carrete que en el móvil te llevaría una tarde, se despacha en minutos.</p>
-
-      <h2>El método</h2>
-      <p><strong>1. Conecta el móvil.</strong> Instala <a href="{pc}">PixCuller</a> en un Mac o en un PC con Windows 10/11; no hace falta instalar nada en el móvil. Conecta el móvil con un cable USB, desbloquéalo, elige « Transferencia de archivos » en su notificación USB y después haz clic en « Teléfono Android » y en « Conectar por USB ».</p>
-      {shot:android|PixCuller conectado por USB a un móvil Android, con sus fotos listas para ordenar}
-      <p><strong>2. Empieza por lo que más pesa.</strong> La vista Viajes muestra el espacio que ocupa cada viaje; los vídeos largos y las vacaciones antiguas suelen liberar más.</p>
-      <p><strong>3. Elimina las tomas casi idénticas.</strong> Las ráfagas y las tomas repetidas de la misma escena llevan una insignia. Compáralas lado a lado, quédate con la mejor y marca el resto.</p>
-      <p><strong>4. Limpia capturas de pantalla y fotos borrosas.</strong> Rara vez merecen quedarse y se marcan rápido todas juntas.</p>
-      <p><strong>5. Confirma el borrado.</strong> PixCuller borra las fotos directamente por el cable. El borrado es inmediato y definitivo en el móvil (no hay papelera que vaciar, el espacio se recupera enseguida), y por defecto PixCuller guarda durante 30 días una copia de cada elemento borrado en tu ordenador, en una carpeta « PixCuller Trash » dentro de Imágenes.</p>
-      {shot:backups|Carpeta de copias de 30 días de PixCuller con las fotos borradas del móvil Android}
-
-      <h2>¿Necesito Google One?</h2>
-      <p>El almacenamiento en la nube es una buena copia de seguridad, pero lo guarda todo, duplicados incluidos. Limpiar primero significa que necesitas menos almacenamiento, en el móvil y en la nube.</p>
-
-      <h2>Conviene saber</h2>
-      <ul>
-        <li>Sin cuenta y sin envíos: el móvil y el ordenador se comunican por el cable USB.</li>
-        <li>PixCuller es gratis, sin suscripción.</li>
       </ul>"""),
 ],
 }

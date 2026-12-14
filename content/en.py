@@ -115,102 +115,11 @@ dict(slug="sort-iphone-photos-on-mac-or-pc",
 
       <h2>Good to know</h2>
       <ul>
+        <li>To free up space fast, start with the heaviest trips, long videos and screenshots.</li>
         <li>Everything stays on your computer and your iPhone: no account, no cloud, no upload.</li>
         <li>PixCuller never modifies your originals and only deletes what you confirm.</li>
         <li>PixCuller is free, and sorting a folder of photos already on the computer works the same way and is never limited.</li>
       </ul>"""),
-dict(slug="sort-photos-on-computer",
-     title="How to sort and delete thousands of photos faster on a Mac or PC",
-     desc="Why sorting photos on a big screen is faster than on a phone, and a simple method to sort, compare and delete thousands of photos in one sitting.",
-     h1="How to sort and delete thousands of photos faster on a Mac or PC",
-     body="""      <p class="answer">Sort them on a computer: a big screen, a mouse and side-by-side comparison turn a project you never finish into a single evening. Group the library by trip, remove the near-copies, then delete the rest in one go.</p>
-
-      <p>If your camera roll holds ten thousand photos, sorting it on a phone screen is a project you will never finish. On a computer it can be a single evening. Here is why, and a method that works.</p>
-
-      <h2>Why a computer is faster</h2>
-      <ul>
-        <li><strong>More on screen:</strong> dozens of photos at once instead of a handful.</li>
-        <li><strong>Precise selection:</strong> a mouse and keyboard select hundreds of photos in seconds.</li>
-        <li><strong>Real comparison:</strong> similar photos next to each other at a size where focus and expressions are visible.</li>
-      </ul>
-
-      <h2>A method that works</h2>
-      <p><strong>1. Group by trip.</strong> Sorting by date and place breaks the library into manageable pieces. Start with the trip that takes the most space.</p>
-      {shot:trips|The Trips view grouping a large photo library by trip and showing the space each one takes}
-      <p><strong>2. Remove the near-copies.</strong> Compare each group of similar shots, keep the best and mark the rest.</p>
-      <p><strong>3. Filter the noise.</strong> Hide places you don't care about (home, work) so real trips stand out, and filter by size to find heavy files.</p>
-      <p><strong>4. Delete in one go.</strong> Mark hundreds of photos and confirm once.</p>
-      {shot:grid|The photo grid with many photos marked for deletion before one confirmation}
-
-      <h2>PixCuller does exactly this</h2>
-      <p><a href="{pc}">PixCuller</a> is a free desktop app for Mac and Windows. Its Trips view groups the library by trip and shows the space each takes, similar photos carry a badge, and you can compare up to six side by side. It reads an iPhone or Android phone over a USB cable, or any folder on your computer, works 100% on-device and never modifies your originals.</p>
-      <p>On a phone, PixCuller deletes directly over the USB cable, from a Mac or a Windows PC (with iCloud Photos off on an iPhone). The deletion is permanent on the phone, with a copy kept on your computer for 30 days by default. In a folder, files go to the Trash or Recycle Bin. Sorting is never limited.</p>
-
-      <h2>Tips for a long session</h2>
-      <ul>
-        <li>Work trip by trip, not by scrolling the whole library.</li>
-        <li>Decide fast: if two shots look alike, keep one.</li>
-        <li>Delete at the end of each trip, so progress is visible.</li>
-      </ul>"""),
-dict(slug="free-up-iphone-from-mac-or-pc",
-     title="How to sort photos and free up your iPhone storage from a Mac or Windows PC",
-     desc="Plug in your iPhone, sort photos on a big screen and delete what you don't need to free up space, without iCloud and without sending anything online.",
-     h1="How to sort photos and free up your iPhone from a Mac or Windows PC",
-     body="""      <p class="answer">Plug the iPhone into a Mac or Windows PC with a USB cable, sort its photos in PixCuller and delete what you don't need to free up space. iCloud Photos must be off; the deletion is permanent on the iPhone, but a copy stays on your computer for 30 days by default.</p>
-
-      <p>Cleaning a full iPhone on the iPhone is tedious. From a computer you can see far more photos at once and decide faster. Here is the whole process.</p>
-
-      <h2>What you need</h2>
-      <ul>
-        <li>A Mac (Apple Silicon) or a Windows 10/11 PC.</li>
-        <li>A USB cable. On Windows, also the free Apple Devices app from the Microsoft Store.</li>
-        <li><a href="{pc}">PixCuller</a>, free for both systems.</li>
-        <li>For deleting from the iPhone: iCloud Photos turned off.</li>
-      </ul>
-
-      <h2>Step by step</h2>
-      <p><strong>1. Plug in and trust.</strong> Connect the iPhone, unlock it and tap Trust.</p>
-      <p><strong>2. Open the Trips view.</strong> PixCuller groups your camera roll by trip and shows the space each takes.</p>
-      {shot:trips|The Trips view of an iPhone camera roll, with the heaviest trips listed first}
-      <p><strong>3. Sort the heaviest trips.</strong> Compare similar shots, keep the best, and mark the rest, plus screenshots and big videos you don't need.</p>
-      <p><strong>4. Confirm the deletion.</strong> With iCloud Photos off, PixCuller deletes the photos directly over the USB cable. The deletion is immediate and permanent on the iPhone, but by default PixCuller keeps a copy of each deleted item on your computer for 30 days, in a “PixCuller Trash” folder in Pictures.</p>
-      {shot:review|The deletion confirmation showing the marked photos and the 30-day copy option}
-      <p><strong>5. If iCloud Photos is on.</strong> PixCuller refuses the deletion: turn iCloud Photos off (Settings > [your name] > iCloud > Photos) or delete in the iPhone's Photos app.</p>
-
-      <h2>Is it safe?</h2>
-      <p>Yes: your photos stay on your devices, with no account, no cloud and no upload. PixCuller only reads your photos until you confirm. A deletion is permanent on the iPhone, but a copy stays on your computer for 30 days by default.</p>
-
-      <h2>On Windows</h2>
-      <p>The steps are the same on Windows 10 and 11. Install the free Apple Devices app from the Microsoft Store first, so PixCuller can read the iPhone. The app is not code-signed yet, so SmartScreen may warn on first launch.</p>"""),
-dict(slug="compare-similar-photos-keep-the-best",
-     title="How to sort similar photos, keep the best one and delete the rest",
-     desc="A simple routine to sort near-identical photos: choose the best shot on a big screen, then delete the rest to free up space.",
-     h1="How to sort similar photos, keep the best one and delete the rest",
-     body="""      <p class="answer">Put the similar photos side by side at the same size and judge them in order: focus, expressions, framing, then the moment. Keep the best one and delete the others.</p>
-
-      <p>You took six photos of the same moment and they all look fine. Choosing the best takes seconds with the right method, and a few minutes with the wrong one.</p>
-
-      <h2>What to check, in this order</h2>
-      <ol>
-        <li><strong>Focus.</strong> Zoom on the eyes or the main subject. A blurry subject is disqualifying.</li>
-        <li><strong>Expressions.</strong> Eyes open, natural smiles, nobody mid-blink.</li>
-        <li><strong>Framing.</strong> Nothing cut off, a clean background, the horizon straight.</li>
-        <li><strong>Moment.</strong> If two shots are equal, keep the one that feels more alive.</li>
-      </ol>
-
-      <h2>Why side by side matters</h2>
-      <p>Flipping between photos makes small differences hard to see. Seeing them next to each other at the same size makes the sharpest or best-framed one obvious. A computer screen shows up to six at once, where a phone shows one.</p>
-      {shot:compare|Up to six similar photos side by side at the same size to pick the sharpest one}
-
-      <h2>A faster routine</h2>
-      <p>Group similar photos first, so you never hunt for them in the library. For each group, open the comparison, pick one and mark the others. You decide in seconds, not minutes.</p>
-
-      <h2>Do it with PixCuller</h2>
-      <p><a href="{pc}">PixCuller</a> shows a badge on similar photos, opens up to six side by side and lets you mark the rest in one click. It works on an iPhone connected by USB or on any folder on your Mac or PC, offline, and it never modifies your originals.</p>
-      {shot:grid|The photo grid where similar photos carry a badge and can be marked in one click}
-
-      <h2>Keep, don't regret</h2>
-      <p>When you are unsure, keep two. When PixCuller deletes from a phone, it keeps a copy on your computer for 30 days by default; in a folder, files go to the Trash or Recycle Bin. Either way, you can still change your mind.</p>"""),
 dict(slug="find-duplicate-photos-on-mac-or-windows",
      title="How to find, sort and delete duplicate photos on a Mac or Windows PC",
      desc="Find exact copies, bursts and near-identical shots in your photo folders or on an external drive, keep the best and delete the rest.",
@@ -237,6 +146,15 @@ dict(slug="find-duplicate-photos-on-mac-or-windows",
       <p><strong>3. Keep the best one.</strong> Open a group to compare up to six photos side by side, keep the sharpest and mark the rest.</p>
       {shot:compare|A group of near-identical photos open side by side to keep the sharpest one}
       <p><strong>4. Delete safely.</strong> Marked files go to the Trash on a Mac, where Put Back restores them, or to the Recycle Bin on Windows, so you can restore them if you change your mind.</p>
+
+      <h2>Which one to keep in a group</h2>
+      <p>With near-identical shots side by side, judge them in this order:</p>
+      <ol>
+        <li><strong>Focus.</strong> Zoom on the eyes or the main subject. A blurry subject is disqualifying.</li>
+        <li><strong>Expressions.</strong> Eyes open, natural smiles, nobody mid-blink.</li>
+        <li><strong>Framing.</strong> Nothing cut off, a clean background, the horizon straight.</li>
+        <li><strong>Moment.</strong> If two shots are equal, keep the one that feels more alive. When you are unsure, keep two.</li>
+      </ol>
 
       <h2>Good to know</h2>
       <ul>
@@ -269,6 +187,20 @@ dict(slug="sort-photo-folder-external-drive",
       <h2>5. Delete safely</h2>
       <p>Confirmed files go to the Trash on a Mac or the Recycle Bin on Windows, so a mistake can be undone. Empty it once you are sure.</p>
       {shot:backups|The Backup folders setting where PixCuller checks which photos are already saved on your disk}
+
+      <h2>Why a computer is faster than a phone</h2>
+      <ul>
+        <li><strong>More on screen:</strong> dozens of photos at once instead of a handful.</li>
+        <li><strong>Precise selection:</strong> a mouse and keyboard select hundreds of photos in seconds.</li>
+        <li><strong>Real comparison:</strong> similar photos next to each other at a size where focus and expressions are visible.</li>
+      </ul>
+
+      <h2>Tips for a long session</h2>
+      <ul>
+        <li>Work trip by trip, not by scrolling the whole library, and delete at the end of each trip so progress is visible.</li>
+        <li>Hide places you don't care about (home, work) so real trips stand out, and filter by size to find heavy files.</li>
+        <li>Decide fast: if two shots look alike, keep one.</li>
+      </ul>
 
       <h2>Good to know</h2>
       <ul>
@@ -306,6 +238,9 @@ dict(slug="sort-android-photos-on-mac-or-pc",
       {shot:compare|Similar photos from the Android phone compared side by side to keep the best one}
       <p><strong>4. Delete safely.</strong> Click Delete and confirm. PixCuller deletes the photos directly over the cable: the deletion is immediate and permanent on the phone (the photos do not go to its trash), but by default PixCuller keeps a copy of each deleted item on your computer for 30 days, in a “PixCuller Trash” folder in Pictures, so a mistake can be undone.</p>
 
+      <h2>Do I need Google One?</h2>
+      <p>Cloud storage is a fine backup, but it keeps everything, duplicates included. Cleaning first means you need less storage, on the phone and in the cloud.</p>
+
       <h2>Good to know</h2>
       <ul>
         <li>Everything stays on your computer and your phone: no account, no cloud, no upload.</li>
@@ -313,34 +248,6 @@ dict(slug="sort-android-photos-on-mac-or-pc",
         <li>Deleting from File Explorer on Windows is permanent with no copy kept; PixCuller keeps the 30-day copy on the computer by default.</li>
         <li>PixCuller is free, with no subscription, and sorting a folder on the computer works the same way.</li>
         <li>Got an iPhone too? It connects with a USB cable as well.</li>
-      </ul>"""),
-dict(slug="free-up-android-from-mac-or-pc",
-     title="How to sort photos and free up Android storage from a Mac or Windows PC",
-     desc="Connect your Android phone by USB, sort photos on a big screen and delete what you don't need to free up space, without Google One or any upload.",
-     h1="How to sort photos and free up your Android phone's storage from a Mac or PC",
-     body="""      <p class="answer">Connect the Android phone to a Mac or Windows PC with a USB cable, sort its photos and videos in PixCuller and delete what you don't need: the space comes back right away. The deletion is permanent on the phone, but PixCuller keeps a copy on your computer for 30 days by default.</p>
-
-      <p>When an Android phone runs out of space, photos and videos are almost always the reason. Clearing them on a small screen is slow. From a computer you see more at once and decide faster, without buying more cloud storage.</p>
-
-      <h2>Why a computer helps</h2>
-      <p>A big screen shows dozens of photos at once, a mouse selects hundreds in seconds, and comparing near-identical shots side by side is far easier than swiping back and forth. A camera roll that would take an evening on the phone takes minutes.</p>
-
-      <h2>The method</h2>
-      <p><strong>1. Connect the phone.</strong> Install <a href="{pc}">PixCuller</a> on a Mac or a Windows 10/11 PC; nothing needs to be installed on the phone. Plug in the phone with a USB cable, unlock it, choose “File transfer” in its USB notification, then click Android phone and Connect over USB.</p>
-      {shot:android|PixCuller connected to an Android phone over USB, listing its photos and videos}
-      <p><strong>2. Start with what weighs the most.</strong> The Trips view shows the space each trip takes; long videos and old vacations usually free the most.</p>
-      <p><strong>3. Remove the near-duplicates.</strong> Bursts and repeated shots of the same scene carry a badge. Compare them side by side, keep the best one, mark the rest.</p>
-      <p><strong>4. Clear screenshots and blurry shots.</strong> They rarely deserve to stay and are quick to mark as a batch.</p>
-      <p><strong>5. Confirm the deletion.</strong> PixCuller deletes the photos directly over the cable. The deletion is immediate and permanent on the phone (no trash to empty, the space comes back right away), and by default PixCuller keeps a copy of each deleted item on your computer for 30 days, in a “PixCuller Trash” folder in Pictures.</p>
-      {shot:trips|The Trips view showing the space each trip takes on the Android phone}
-
-      <h2>Do I need Google One?</h2>
-      <p>Cloud storage is a fine backup, but it keeps everything, duplicates included. Cleaning first means you need less storage, on the phone and in the cloud.</p>
-
-      <h2>Good to know</h2>
-      <ul>
-        <li>No account and no upload: the phone and the computer talk over the USB cable.</li>
-        <li>PixCuller is free, with no subscription.</li>
       </ul>"""),
 ],
 }

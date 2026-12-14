@@ -1210,6 +1210,11 @@ MERGED_SLUGS = {
     "sort-android-photos-on-pc": "sort-android-photos-on-mac-or-pc",
     "find-duplicate-photos-on-mac": "find-duplicate-photos-on-mac-or-windows",
     "find-duplicate-photos-on-windows": "find-duplicate-photos-on-mac-or-windows",
+    # Merged on 2026-12-14 (8 guides -> 4): the unique parts moved into the surviving guide.
+    "free-up-iphone-from-mac-or-pc": "sort-iphone-photos-on-mac-or-pc",
+    "free-up-android-from-mac-or-pc": "sort-android-photos-on-mac-or-pc",
+    "compare-similar-photos-keep-the-best": "find-duplicate-photos-on-mac-or-windows",
+    "sort-photos-on-computer": "sort-photo-folder-external-drive",
 }
 
 # iPhone article -> its Android twin (same product blog); each one links to the other.
@@ -1217,7 +1222,6 @@ TWINS = {
     "free-up-iphone-storage": "free-up-android-storage",
     "delete-duplicate-photos-iphone": "delete-duplicate-photos-android",
     "sort-iphone-photos-on-mac-or-pc": "sort-android-photos-on-mac-or-pc",
-    "free-up-iphone-from-mac-or-pc": "free-up-android-from-mac-or-pc",
 }
 
 def twin_note(lang, slug):
@@ -1255,22 +1259,18 @@ def render_blog_post(lang, p):
 
 # Real last-change date per page (git date of the last commit that touched the page). Update a date only when
 # the page text really changes, never on a plain rebuild.
-PAGE_DATES = {"about.html": "2026-12-08", "index.html": "2026-12-08", "faq.html": "2026-12-08", "blog.html": "2026-12-08", "privacy.html": "2026-11-17"}
+PAGE_DATES = {"about.html": "2026-12-08", "index.html": "2026-12-14", "faq.html": "2026-12-08", "blog.html": "2026-12-14", "privacy.html": "2026-11-17"}
 
 # Per-article (published, modified). Never tie these to LASTMOD: a date that moves on every rebuild reads
 # as fake freshness to search engines. Bump "modified" only when an article's text really changes.
 POST_DATES = {
-    "sort-iphone-photos-on-mac-or-pc": ("2026-12-08", "2026-12-08"),
-    "sort-android-photos-on-mac-or-pc": ("2026-12-08", "2026-12-08"),
-    "find-duplicate-photos-on-mac-or-windows": ("2026-12-08", "2026-12-08"),
+    "sort-iphone-photos-on-mac-or-pc": ("2026-12-08", "2026-12-14"),
+    "sort-android-photos-on-mac-or-pc": ("2026-12-08", "2026-12-14"),
+    "find-duplicate-photos-on-mac-or-windows": ("2026-12-08", "2026-12-14"),
     "free-up-iphone-storage": ("2026-11-03", "2026-11-03"),
     "delete-duplicate-photos-iphone": ("2026-11-03", "2026-11-03"),
     "clean-up-vacation-photos": ("2026-11-03", "2026-11-03"),
-    "sort-photos-on-computer": ("2026-11-03", "2026-12-08"),
-    "free-up-iphone-from-mac-or-pc": ("2026-11-03", "2026-12-08"),
-    "compare-similar-photos-keep-the-best": ("2026-11-03", "2026-12-08"),
-    "sort-photo-folder-external-drive": ("2026-11-10", "2026-12-08"),
-    "free-up-android-from-mac-or-pc": ("2026-11-10", "2026-12-08"),
+    "sort-photo-folder-external-drive": ("2026-11-10", "2026-12-14"),
     "free-up-android-storage": ("2026-11-10", "2026-11-10"),
     "delete-duplicate-photos-android": ("2026-11-10", "2026-11-10"),
 }

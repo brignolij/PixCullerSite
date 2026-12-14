@@ -17,13 +17,9 @@
 - [PixCuller FAQ](https://pixculler.idealy.ch/faq.html): questions and answers.
 - [PixCuller blog](https://pixculler.idealy.ch/blog.html): guides.
 - [How to sort and delete iPhone photos from a Mac or PC](https://pixculler.idealy.ch/blog-sort-iphone-photos-on-mac-or-pc.html): Sort thousands of iPhone photos on a Mac or Windows PC, then delete what you don't need over USB. What the built-in tools do, and a faster way.
-- [How to sort and delete thousands of photos faster on a Mac or PC](https://pixculler.idealy.ch/blog-sort-photos-on-computer.html): Why sorting photos on a big screen is faster than on a phone, and a simple method to sort, compare and delete thousands of photos in one sitting.
-- [How to sort photos and free up your iPhone from a Mac or Windows PC](https://pixculler.idealy.ch/blog-free-up-iphone-from-mac-or-pc.html): Plug in your iPhone, sort photos on a big screen and delete what you don't need to free up space, without iCloud and without sending anything online.
-- [How to sort similar photos, keep the best one and delete the rest](https://pixculler.idealy.ch/blog-compare-similar-photos-keep-the-best.html): A simple routine to sort near-identical photos: choose the best shot on a big screen, then delete the rest to free up space.
 - [How to find, sort and delete duplicate and similar photos on a Mac or Windows PC](https://pixculler.idealy.ch/blog-find-duplicate-photos-on-mac-or-windows.html): Find exact copies, bursts and near-identical shots in your photo folders or on an external drive, keep the best and delete the rest.
 - [How to sort and clean up a big folder of photos, or a whole external drive](https://pixculler.idealy.ch/blog-sort-photo-folder-external-drive.html): Old backups, camera cards, an external drive full of photos: sort thousands of files by trip, delete near-duplicates and keep the best.
 - [How to sort and delete Android photos from a Mac or PC](https://pixculler.idealy.ch/blog-sort-android-photos-on-mac-or-pc.html): Sort thousands of Android photos on a Mac or Windows PC over USB, then delete what you don't need. What the built-in tools do, and a faster way.
-- [How to sort photos and free up your Android phone's storage from a Mac or PC](https://pixculler.idealy.ch/blog-free-up-android-from-mac-or-pc.html): Connect your Android phone by USB, sort photos on a big screen and delete what you don't need to free up space, without Google One or any upload.
 - [Privacy Policy](https://pixculler.idealy.ch/privacy.html): what data PixCuller uses, where it stays (on the computer), the optional anonymous usage statistics, and why.
 
 ## Languages

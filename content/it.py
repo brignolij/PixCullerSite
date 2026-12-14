@@ -120,98 +120,6 @@ dict(slug="sort-iphone-photos-on-mac-or-pc",
         <li>PixCuller non modifica mai gli originali ed elimina solo ciò che confermi.</li>
         <li>PixCuller è gratuito, e ordinare una cartella di foto già sul computer non ha mai limiti.</li>
       </ul>"""),
-dict(slug="sort-photos-on-computer",
-     title="Ordinare migliaia di foto più in fretta ed eliminare ciò che non serve su Mac o PC Windows",
-     desc="Perché ordinare le foto su un grande schermo è molto più veloce che sul telefono, e un metodo per eliminare ciò che non serve in una sola sessione.",
-     h1="Come ordinare migliaia di foto più in fretta ed eliminare il superfluo su Mac o PC",
-     body="""      <p class="answer">Sì: su un Mac o su un PC Windows puoi ordinare migliaia di foto in una sola serata, grazie a uno schermo grande, alla selezione con il mouse e al confronto fianco a fianco. Su un telefono l'eliminazione è definitiva, ma PixCuller ne conserva una copia per 30 giorni sul computer.</p>
-
-      <p>Se il tuo rullino contiene diecimila foto, ordinarlo sullo schermo di un telefono è un progetto che non finirai mai. Su un computer può bastare una serata. Ecco perché, e un metodo che funziona.</p>
-
-      <h2>Perché un computer è più veloce</h2>
-      <ul>
-        <li><strong>Più cose sullo schermo:</strong> decine di foto alla volta invece di una manciata.</li>
-        <li><strong>Selezione precisa:</strong> mouse e tastiera selezionano centinaia di foto in pochi secondi.</li>
-        <li><strong>Vero confronto:</strong> foto simili una accanto all'altra a una dimensione in cui messa a fuoco ed espressioni sono ben visibili.</li>
-      </ul>
-
-      <h2>Un metodo che funziona</h2>
-      <p><strong>1. Raggruppa per viaggio.</strong> Ordinare per data e luogo divide la libreria in parti gestibili. Parti dal viaggio che occupa più spazio.</p>
-      {shot:trips|La vista Viaggi di PixCuller con la libreria divisa in viaggi, ciascuno con lo spazio che occupa}
-      <p><strong>2. Elimina le quasi copie.</strong> Confronta ogni gruppo di scatti simili, tieni il migliore e seleziona gli altri.</p>
-      {shot:compare|Il confronto fianco a fianco di un gruppo di scatti simili, con la foto migliore da tenere}
-      <p><strong>3. Filtra il rumore.</strong> Nascondi i luoghi che non ti interessano (casa, lavoro) così i veri viaggi risaltano, e filtra per dimensione per trovare i file pesanti.</p>
-      <p><strong>4. Elimina in un colpo solo.</strong> Seleziona centinaia di foto e conferma una volta sola.</p>
-
-      <h2>PixCuller fa esattamente questo</h2>
-      <p><a href="{pc}">PixCuller</a> è un'app desktop gratuita per Mac e Windows. La sua vista Viaggi raggruppa la libreria per viaggio e mostra lo spazio occupato da ciascuno, le foto simili hanno un badge e puoi confrontarne fino a sei fianco a fianco. Legge un iPhone o un telefono Android tramite un cavo USB, o qualsiasi cartella sul tuo computer, funziona 100% sul dispositivo e non modifica mai i tuoi originali.</p>
-      <p>Su un telefono, PixCuller elimina direttamente tramite il cavo USB, da un Mac o da un PC Windows 10/11 (con Foto di iCloud disattivato su un iPhone). L'eliminazione è definitiva sul telefono, con una copia conservata per impostazione predefinita 30 giorni sul tuo computer. In una cartella, i file vanno nel Cestino. Ordinare non ha mai limiti.</p>
-
-      <h2>Consigli per una sessione lunga</h2>
-      <ul>
-        <li>Lavora viaggio per viaggio, non scorrendo l'intera libreria.</li>
-        <li>Decidi in fretta: se due scatti si assomigliano, tienine uno.</li>
-        <li>Elimina alla fine di ogni viaggio, così i progressi si vedono.</li>
-      </ul>"""),
-dict(slug="free-up-iphone-from-mac-or-pc",
-     title="Come liberare spazio su iPhone: ordinare ed eliminare le foto da un Mac o PC Windows",
-     desc="Collega il tuo iPhone, ordina le foto su un grande schermo ed elimina ciò che non ti serve per liberare spazio, senza iCloud e senza inviare nulla online.",
-     h1="Come liberare spazio su iPhone: ordinare ed eliminare le foto da un Mac o PC Windows",
-     body="""      <p class="answer">Per liberare spazio sull'iPhone bastano un cavo USB, un Mac o un PC Windows e PixCuller, a patto che Foto di iCloud sia disattivato. Le foto eliminate spariscono subito e per sempre dall'iPhone, ma una copia resta 30 giorni sul tuo computer.</p>
-
-      <p>Fare pulizia su un iPhone pieno direttamente dall'iPhone è noioso. Da un computer vedi molte più foto alla volta e decidi più in fretta. Ecco l'intero procedimento.</p>
-
-      <h2>Cosa ti serve</h2>
-      <ul>
-        <li>Un Mac (Apple Silicon) o un PC Windows 10/11.</li>
-        <li>Un cavo USB. Su Windows, anche la app gratuita Apple Devices dal Microsoft Store.</li>
-        <li><a href="{pc}">PixCuller</a>, gratuito per entrambi i sistemi.</li>
-        <li>Per eliminare dall'iPhone: Foto di iCloud disattivato.</li>
-      </ul>
-
-      <h2>Passo dopo passo</h2>
-      <p><strong>1. Collega e autorizza.</strong> Collega l'iPhone, sbloccalo e tocca Autorizza.</p>
-      <p><strong>2. Apri la vista Viaggi.</strong> PixCuller raggruppa il tuo rullino per viaggio e mostra lo spazio occupato da ciascuno.</p>
-      {shot:trips|La vista Viaggi di PixCuller con i viaggi dell'iPhone ordinati dal più pesante al più leggero}
-      <p><strong>3. Ordina i viaggi più pesanti.</strong> Confronta gli scatti simili, tieni il migliore e seleziona il resto, più gli screenshot e i video pesanti che non ti servono.</p>
-      <p><strong>4. Conferma l'eliminazione.</strong> Con Foto di iCloud disattivato, PixCuller elimina le foto direttamente tramite il cavo USB. L'eliminazione è immediata e definitiva sull'iPhone, ma per impostazione predefinita PixCuller conserva per 30 giorni una copia di ogni elemento eliminato sul tuo computer, in una cartella «PixCuller Trash» dentro Immagini.</p>
-      {shot:review|La schermata di conferma con le foto selezionate da eliminare e lo spazio che verrà liberato}
-      <p><strong>5. Se Foto di iCloud è attivo.</strong> PixCuller rifiuta l'eliminazione: disattiva Foto di iCloud (Impostazioni > [il tuo nome] > iCloud > Foto) oppure elimina nell'app Foto dell'iPhone.</p>
-
-      <h2>È sicuro?</h2>
-      <p>Sì: le tue foto restano sui tuoi dispositivi, senza account, senza cloud e senza upload. PixCuller si limita a leggere le tue foto finché non confermi. Un'eliminazione è definitiva sull'iPhone, ma una copia resta per impostazione predefinita 30 giorni sul tuo computer.</p>
-
-      <h2>Su Windows</h2>
-      <p>I passaggi sono gli stessi su Windows 10 e 11. Installa prima la app gratuita Apple Devices dal Microsoft Store, così PixCuller può leggere l'iPhone. L'app non è ancora firmata digitalmente, quindi SmartScreen può mostrare un avviso al primo avvio.</p>"""),
-dict(slug="compare-similar-photos-keep-the-best",
-     title="Ordinare foto simili: confrontarle fianco a fianco, tenere la migliore ed eliminare il resto",
-     desc="Una routine semplice per scegliere lo scatto migliore tra foto quasi identiche ed eliminare gli altri per liberare spazio, in fretta su un grande schermo.",
-     h1="Come ordinare foto simili, tenere la migliore ed eliminare il resto",
-     body="""      <p class="answer">Per scegliere la migliore tra foto quasi identiche, confrontale fianco a fianco alla stessa dimensione e controlla in ordine messa a fuoco, espressioni, inquadratura e momento. Poi elimina le altre per liberare spazio: PixCuller ne mostra fino a sei insieme.</p>
-
-      <p>Hai scattato sei foto dello stesso momento e sembrano tutte buone. Scegliere la migliore richiede pochi secondi con il metodo giusto e qualche minuto con quello sbagliato.</p>
-
-      <h2>Cosa controllare, in quest'ordine</h2>
-      <ol>
-        <li><strong>Messa a fuoco.</strong> Ingrandisci sugli occhi o sul soggetto principale. Un soggetto sfocato è motivo di esclusione.</li>
-        <li><strong>Espressioni.</strong> Occhi aperti, sorrisi naturali, nessuno a metà di un battito di ciglia.</li>
-        <li><strong>Inquadratura.</strong> Niente tagliato fuori, sfondo pulito, orizzonte dritto.</li>
-        <li><strong>Momento.</strong> Se due scatti si equivalgono, tieni quello che sembra più vivo.</li>
-      </ol>
-
-      <h2>Perché il confronto fianco a fianco conta</h2>
-      <p>Passare da una foto all'altra rende difficile vedere le piccole differenze. Vederle una accanto all'altra alla stessa dimensione rende evidente quella più nitida o meglio inquadrata. Lo schermo di un computer ne mostra fino a sei insieme, dove un telefono ne mostra una.</p>
-      {shot:compare|Un gruppo di foto simili mostrate fianco a fianco alla stessa dimensione per confrontare messa a fuoco ed espressioni}
-
-      <h2>Una routine più veloce</h2>
-      <p>Raggruppa prima le foto simili, così non devi mai cercarle nella libreria. Per ogni gruppo, apri il confronto, scegline una e seleziona le altre. Decidi in secondi, non in minuti.</p>
-
-      <h2>Fallo con PixCuller</h2>
-      <p><a href="{pc}">PixCuller</a> mostra un badge sulle foto simili, ne apre fino a sei fianco a fianco e ti permette di selezionare le altre con un clic. Funziona su un iPhone collegato via USB o su qualsiasi cartella del tuo Mac o PC, offline, e non modifica mai i tuoi originali.</p>
-      {shot:grid|La griglia di PixCuller con il badge sulle foto simili che ricorrono più volte}
-
-      <h2>Tieni, senza rimpianti</h2>
-      <p>Quando hai dubbi, tienine due. Quando PixCuller elimina da un telefono, conserva per impostazione predefinita una copia sul tuo computer per 30 giorni; in una cartella, i file vanno nel Cestino. In entrambi i casi puoi ancora cambiare idea.</p>"""),
 dict(slug="find-duplicate-photos-on-mac-or-windows",
      title="Come trovare foto duplicate e simili su Mac o Windows, ordinarle ed eliminarle",
      desc="Trova copie esatte, raffiche e scatti quasi identici nelle cartelle di Mac o PC, ordinale, tieni il migliore ed elimina il resto per liberare spazio.",
@@ -319,34 +227,6 @@ dict(slug="sort-android-photos-on-mac-or-pc",
         <li>Eliminare da Esplora file è definitivo e non conserva alcuna copia; PixCuller conserva per impostazione predefinita la copia di 30 giorni sul computer.</li>
         <li>PixCuller è gratuito, senza abbonamento, e ordinare una cartella sul computer funziona allo stesso modo.</li>
         <li>Hai anche un iPhone? Anche lui si collega al computer con un cavo USB.</li>
-      </ul>"""),
-dict(slug="free-up-android-from-mac-or-pc",
-     title="Come liberare spazio su Android: ordinare ed eliminare foto e video da un Mac o PC Windows",
-     desc="Collega il tuo telefono Android via USB, ordina le foto su un grande schermo ed elimina ciò che non serve per liberare spazio, senza Google One né upload.",
-     h1="Come liberare spazio sul tuo telefono Android: ordinare ed eliminare foto e video da Mac o PC",
-     body="""      <p class="answer">Per liberare spazio su un telefono Android bastano un cavo USB e PixCuller su un Mac o su un PC Windows: ordini foto e video su un grande schermo ed elimini quelli che non servono. L'eliminazione è immediata e definitiva sul telefono, ma per impostazione predefinita una copia resta 30 giorni sul computer.</p>
-
-      <p>Quando un telefono Android resta senza spazio, il motivo sono quasi sempre foto e video. Sistemarli su un piccolo schermo è lento. Da un computer vedi di più in una volta e decidi più in fretta, senza comprare altro spazio nel cloud.</p>
-
-      <h2>Perché un computer aiuta</h2>
-      <p>Un grande schermo mostra decine di foto insieme, un mouse ne seleziona centinaia in pochi secondi e confrontare scatti quasi identici fianco a fianco è molto più facile che passare avanti e indietro. Un rullino che sul telefono richiederebbe una serata si sistema in pochi minuti.</p>
-
-      <h2>Il metodo</h2>
-      <p><strong>1. Collega il telefono.</strong> Installa <a href="{pc}">PixCuller</a> su un Mac o su un PC Windows 10/11; sul telefono non serve installare nulla. Collega il telefono con un cavo USB, sbloccalo, scegli «Trasferimento file» nella notifica USB, poi clicca «Telefono Android» e «Collega via USB».</p>
-      {shot:android|PixCuller collegato a un telefono Android via USB, con le foto del telefono pronte da ordinare}
-      <p><strong>2. Parti da ciò che pesa di più.</strong> La vista Viaggi mostra lo spazio occupato da ogni viaggio; i video lunghi e le vecchie vacanze di solito liberano di più.</p>
-      {shot:trips|La vista Viaggi di PixCuller con lo spazio occupato da ogni viaggio, per partire dai più pesanti}
-      <p><strong>3. Elimina gli scatti quasi identici.</strong> Raffiche e scatti ripetuti della stessa scena hanno un badge. Confrontali fianco a fianco, tieni il migliore, seleziona gli altri.</p>
-      <p><strong>4. Elimina screenshot e foto sfocate.</strong> Raramente meritano di restare e si selezionano in blocco in un attimo.</p>
-      <p><strong>5. Conferma l'eliminazione.</strong> PixCuller elimina le foto direttamente tramite il cavo. L'eliminazione è immediata e definitiva sul telefono (nessun cestino da svuotare, lo spazio torna subito disponibile) e per impostazione predefinita PixCuller conserva per 30 giorni una copia di ogni elemento eliminato sul tuo computer, in una cartella «PixCuller Trash» dentro Immagini.</p>
-
-      <h2>Mi serve Google One?</h2>
-      <p>Lo spazio nel cloud è un buon backup, ma conserva tutto, compresi i duplicati. Fare ordine prima significa aver bisogno di meno spazio, sul telefono e nel cloud.</p>
-
-      <h2>Da sapere</h2>
-      <ul>
-        <li>Nessun account e nessun invio: telefono e computer comunicano tramite il cavo USB.</li>
-        <li>PixCuller è gratuito, senza abbonamento.</li>
       </ul>"""),
 ],
 }
