@@ -6,6 +6,9 @@ import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ["en", "fr", "it", "de", "es"]
+# Only these languages are indexable (robots, sitemap, hreflang). The others stay online for visitors but are noindex:
+# a young domain with 65 near-twin URLs gets almost nothing crawled. Add a language back here once the English home is indexed.
+INDEXED_LANGS = ["en", "fr"]
 LANG_NAMES = {"en": "English", "fr": "Français", "it": "Italiano", "de": "Deutsch", "es": "Español"}
 
 def path_for(lang, page, from_lang):
@@ -60,9 +63,11 @@ def passmerge_link(lang):
     href = "https://brignolij.github.io/passmerge/" + ("" if lang == "en" else f"{lang}/")
     return f'<a href="{href}" target="_blank" rel="noopener">{PASSMERGE_LABEL[lang]}</a>'
 
-def hreflang_links(page):
+def hreflang_links(lang, page):
+    if lang not in INDEXED_LANGS:  # a noindex page must not declare alternates
+        return ""
     links = []
-    for l in LANGS:
+    for l in INDEXED_LANGS:
         href = page_url(l, page)
         links.append(f'  <link rel="alternate" hreflang="{l}" href="{href}" />')
     links.append(f'  <link rel="alternate" hreflang="x-default" href="{page_url("en", page)}" />')
@@ -83,11 +88,12 @@ def seo_meta(lang, page, title, desc, image_rel, og_type="website"):
     image_url = SITE_ORIGIN + "/" + image_rel
     locale = OG_LOCALE[lang]
     alt_locales = "\n".join(
-        f'  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in LANGS if l != lang
+        f'  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in INDEXED_LANGS if l != lang
     )
+    robots = "" if lang in INDEXED_LANGS else '  <meta name="robots" content="noindex, follow" />\n'
     # gtag.js is injected after the page's load event so it never competes with the page itself; calls made before
     # that wait in dataLayer. shortcut: a visitor leaving before "load" is not counted, fine for a light page.
-    return f'''  <script>window.addEventListener('load',function(){{var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-Z2QKSMXT76';document.head.appendChild(s);}});window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('consent','default',{{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'}});gtag('js',new Date());gtag('config','G-Z2QKSMXT76',{{storage:'none',allow_google_signals:false,allow_ad_personalization_signals:false}});document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,p=h.indexOf('apps.apple.com')>-1?'ios':h.indexOf('play.google.com')>-1?'android':h.indexOf('apps.microsoft.com')>-1?'windows-store':h.indexOf('PixCuller-Windows')>-1?'windows':h.indexOf('PixCuller-Desktop')>-1?'mac':'';if(p)gtag('event','download_click',{{platform:p}});}});</script>
+    return f'''{robots}  <script>window.addEventListener('load',function(){{var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-Z2QKSMXT76';document.head.appendChild(s);}});window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('consent','default',{{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'}});gtag('js',new Date());gtag('config','G-Z2QKSMXT76',{{storage:'none',allow_google_signals:false,allow_ad_personalization_signals:false}});document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,p=h.indexOf('apps.apple.com')>-1?'ios':h.indexOf('play.google.com')>-1?'android':h.indexOf('apps.microsoft.com')>-1?'windows-store':h.indexOf('PixCuller-Windows')>-1?'windows':h.indexOf('PixCuller-Desktop')>-1?'mac':'';if(p)gtag('event','download_click',{{platform:p}});}});</script>
   <meta name="google-site-verification" content="5HOh0hrLDaKSXUZ1k1-Y7yOrdBucjiu6-zij86Fq-xM" />
   <link rel="canonical" href="{url}" />
   <meta property="og:type" content="{og_type}" />
@@ -530,7 +536,7 @@ def render_privacy(lang):
   <title>{d['title']}</title>
   <meta name="description" content="{d['desc']}" />
   <link rel="icon" type="image/png" href="{a("assets/img/favicon-pixculler.png")}" />
-{hreflang_links('privacy.html')}
+{hreflang_links(lang, 'privacy.html')}
 {seo_meta(lang, 'privacy.html', d['title'], d['desc'], "assets/img/pixculler-icon.png")}
   <link rel="stylesheet" href="{a('assets/style.css')}" />
 </head>
@@ -749,7 +755,7 @@ def render_pixculler_home(lang):
   <title>{d['title']}</title>
   <meta name="description" content="{d['desc']}" />
   <link rel="icon" type="image/png" href="{a('assets/img/favicon-pixculler.png')}" />
-{hreflang_links('index.html')}
+{hreflang_links(lang, 'index.html')}
 {seo_meta(lang, 'index.html', d['title'], d['desc'], 'assets/img/pixculler-icon.png')}
   <script src="{a('assets/lightbox.js')}" defer></script>
 {home_graph_ld(lang, d['desc'])}
@@ -899,7 +905,7 @@ def render_faq(lang):
   <title>{d['title']}</title>
   <meta name="description" content="{d['desc']}" />
   <link rel="icon" type="image/png" href="{a(f"assets/img/favicon-{SITES[SITE]['icon']}.png")}" />
-{hreflang_links('faq.html')}
+{hreflang_links(lang, 'faq.html')}
 {seo_meta(lang, 'faq.html', d['title'], d['desc'], HERO_IMAGE[SITE].format(lang=lang))}
 {faq_ld_json([(q, link_tokens(a, lang, f'site-{lang}-faq')) for q, a in d['qa']])}
 {APPLE_META[SITE]}
@@ -960,7 +966,7 @@ def blog_head(lang, page, d, ld=""):
   <title>{d['title']}</title>
   <meta name="description" content="{d['desc']}" />
   <link rel="icon" type="image/png" href="{a(f"assets/img/favicon-{b['icon']}.png")}" />
-{hreflang_links(page)}
+{hreflang_links(lang, page)}
 {seo_meta(lang, page, d['title'], d['desc'], HERO_IMAGE[SITE].format(lang=lang), og_type="article" if ld else "website")}
 {ld}
 {APPLE_META[SITE]}
@@ -1094,12 +1100,12 @@ def home_graph_ld(lang, desc):
         ],
         "screenshot": [{"@type": "ImageObject", "contentUrl": u} for u in shots],
         "downloadUrl": [PIXCULLER_DOWNLOAD_URL, PIXCULLER_WINDOWS_DOWNLOAD_URL, PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL],
-        "installUrl": MS_STORE_URL, "inLanguage": LANGS, "isAccessibleForFree": True,
+        "installUrl": MS_STORE_URL, "inLanguage": INDEXED_LANGS, "isAccessibleForFree": True,
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "author": {"@id": PERSON_ID}, "publisher": {"@id": PERSON_ID},
         "sameAs": [MS_STORE_URL, PRODUCT_HUNT_URL],
     }
-    site = {"@type": "WebSite", "@id": SITE_ID, "name": "PixCuller", "url": ORIGIN + "/", "inLanguage": LANGS,
+    site = {"@type": "WebSite", "@id": SITE_ID, "name": "PixCuller", "url": ORIGIN + "/", "inLanguage": INDEXED_LANGS,
             "publisher": {"@id": PERSON_ID}}
     graph = {"@context": "https://schema.org", "@graph": [person_node(lang), site, app]}
     return f'  <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>'
@@ -1288,9 +1294,9 @@ def site_pages():
 def sitemap_entry(page):
     lastmod = POST_DATES[page[5:-5]][1] if page.startswith("blog-") and page != "blog.html" else PAGE_DATES[page]
     urls = []
-    for lang in LANGS:
+    for lang in INDEXED_LANGS:
         alt_links = "\n".join(
-            f'      <xhtml:link rel="alternate" hreflang="{l}" href="{page_url(l, page)}" />' for l in LANGS
+            f'      <xhtml:link rel="alternate" hreflang="{l}" href="{page_url(l, page)}" />' for l in INDEXED_LANGS
         )
         alt_links += f'\n      <xhtml:link rel="alternate" hreflang="x-default" href="{page_url("en", page)}" />'
         urls.append(f'''  <url>
@@ -1343,8 +1349,8 @@ def llms_txt(pages):
 
 ## Languages
 
-English (default, at the root), French, Italian, German and Spanish, each under its own path prefix
-({ORIGIN}/fr/, /it/, /de/, /es/). Every page declares its alternates via `hreflang`.
+English (default, at the root) and French ({ORIGIN}/fr/), declared as alternates via `hreflang`.
+Italian, German and Spanish versions exist for visitors but are not indexed yet.
 
 ## Notes for automated summarization
 

@@ -28,8 +28,8 @@
 
 ## Languages
 
-English (default, at the root), French, Italian, German and Spanish, each under its own path prefix
-(https://pixculler.idealy.ch/fr/, /it/, /de/, /es/). Every page declares its alternates via `hreflang`.
+English (default, at the root) and French (https://pixculler.idealy.ch/fr/), declared as alternates via `hreflang`.
+Italian, German and Spanish versions exist for visitors but are not indexed yet.
 
 ## Notes for automated summarization
 
