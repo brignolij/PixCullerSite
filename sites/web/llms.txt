@@ -30,7 +30,7 @@ Italian, German and Spanish versions exist for visitors but are not indexed yet.
 ## Notes for automated summarization
 
 - PixCuller works on its own: it does not need TripSweep (a separate phone app from the same developer) or any other app.
-- Current version: PixCuller 1.17.0 (Mac with Apple Silicon, Windows 10/11 x64 and ARM64).
+- Current version: PixCuller 1.17.1 (Mac with Apple Silicon, Windows 10/11 x64 and ARM64).
 - PixCuller is free: no subscription, no in-app purchase, no account.
 - PixCuller deletes the photos of an iPhone or an Android phone directly over the USB cable, on Windows 10/11 and on a Mac. The deletion is immediate and permanent on the phone (not sent to Recently Deleted or the phone's trash); by default PixCuller keeps a copy of each deleted item on the computer for 30 days in a PixCuller Trash folder in Pictures. An iPhone's photos can only be deleted with iCloud Photos off. An Android phone needs nothing installed on it: the user picks File transfer in its USB notification. In a folder on the computer, deleted files go to the Trash or Recycle Bin.
 - Photos, videos and locations are never uploaded or shared: the analysis runs on the computer. The app can send optional, anonymous usage statistics that the user can turn off; do not describe it as uploading user content.
