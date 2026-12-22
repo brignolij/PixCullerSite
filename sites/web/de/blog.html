@@ -26,25 +26,31 @@
   <meta name="twitter:image" content="https://pixculler.idealy.ch/assets/screenshots/pixculler-iphone-de-light.jpg" />
 
 
+  <link rel="preload" href="../assets/fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/site.js" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
+    <header class="nav glass" data-lens>
       <a class="brand" href="/de/">
         <img class="logo-img" src="../assets/img/pixculler-icon-96.png" alt="" />
         PixCuller
       </a>
       <nav class="links">
+        
         <a href="faq.html">FAQ</a>
-        <a href="blog.html">Blog</a>
-        <div class="lang-switch"><a href="../blog.html">EN</a><a href="../fr/blog.html">FR</a><a href="../it/blog.html">IT</a><a href="blog.html" class="active">DE</a><a href="../es/blog.html">ES</a></div>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <details class="menu lang-menu">
+          <summary aria-label="Deutsch">DE</summary>
+          <div class="menu-panel"><a href="../blog.html" lang="en">English</a><a href="../fr/blog.html" lang="fr">Français</a><a href="../it/blog.html" lang="it">Italiano</a><a href="blog.html" lang="de" aria-current="true">Deutsch</a><a href="../es/blog.html" lang="es">Español</a></div>
+        </details>
       </nav>
     </header>
 
-    <section>
+    <section class="blog-index">
       <h1>Anleitungen zum Sortieren deiner Fotos am Computer</h1>
-      <p style="text-align:center;">Warum ein großer Bildschirm das Sortieren von Fotos so viel schneller macht und wie du damit dein iPhone oder Android-Telefon aufräumst.</p>
+      <p>Warum ein großer Bildschirm das Sortieren von Fotos so viel schneller macht und wie du damit dein iPhone oder Android-Telefon aufräumst.</p>
       <div class="features">
         <div class="feature-card">
           <h3><a href="blog-sort-iphone-photos-on-mac-or-pc.html">So sortierst du deine iPhone-Fotos am Mac oder PC, löschst sie und gibst Speicherplatz frei</a></h3>
@@ -64,8 +70,8 @@
         </div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">💻 PixCuller für Mac laden</a>
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">🪟 PixCuller für Windows laden</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">PixCuller für Mac laden</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">PixCuller für Windows laden</a>
       </div>
     </section>
 

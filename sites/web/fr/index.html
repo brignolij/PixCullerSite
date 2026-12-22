@@ -26,53 +26,62 @@
   <meta name="twitter:image" content="https://pixculler.idealy.ch/assets/img/pixculler-icon.png" />
   <script src="../assets/lightbox.js" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://pixculler.idealy.ch/#jeffrey-brignoli", "name": "Jeffrey Brignoli", "url": "https://pixculler.idealy.ch/fr/about.html", "jobTitle": "Independent software developer", "address": {"@type": "PostalAddress", "addressCountry": "CH"}, "sameAs": ["https://github.com/brignolij", "https://ko-fi.com/jeffreybrignoli"]}, {"@type": "WebSite", "@id": "https://pixculler.idealy.ch/#website", "name": "PixCuller", "url": "https://pixculler.idealy.ch/", "inLanguage": ["en", "fr"], "publisher": {"@id": "https://pixculler.idealy.ch/#jeffrey-brignoli"}}, {"@type": "SoftwareApplication", "@id": "https://pixculler.idealy.ch/#pixculler", "name": "PixCuller", "description": "Branchez votre iPhone ou Android à un Mac ou PC : photos en grand, photos similaires côte à côte, suppression par USB. Gratuit, sans compte, annulable 30 jours.", "url": "https://pixculler.idealy.ch/fr/", "image": "https://pixculler.idealy.ch/assets/img/pixculler-icon.png", "applicationCategory": "PhotoApplication", "operatingSystem": "macOS (Apple Silicon), Windows 10, Windows 11", "softwareVersion": "2.0.0", "softwareRequirements": "Mac with Apple Silicon, or Windows 10/11 (64-bit or ARM64)", "featureList": ["Shows the photos of an iPhone, an Android phone or any folder full size on the computer's big screen, to see and sort them properly", "Groups the library by trip, with the space each trip takes", "Shows similar photos and duplicates side by side (up to six at once)", "Deletes marked photos over a USB cable, keeping a copy on the computer for 30 days by default", "Works on any folder or external drive", "Photo analysis runs on-device, no account"], "screenshot": [{"@type": "ImageObject", "contentUrl": "https://pixculler.idealy.ch/assets/screenshots/pixculler-grid-fr-light.jpg"}, {"@type": "ImageObject", "contentUrl": "https://pixculler.idealy.ch/assets/screenshots/pixculler-trips-fr-light.jpg"}, {"@type": "ImageObject", "contentUrl": "https://pixculler.idealy.ch/assets/screenshots/pixculler-review-fr-light.jpg"}, {"@type": "ImageObject", "contentUrl": "https://pixculler.idealy.ch/assets/screenshots/pixculler-compare-fr-light.jpg"}], "downloadUrl": ["https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip", "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip", "https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip"], "installUrl": "https://apps.microsoft.com/detail/9n6wv393b3pl", "inLanguage": ["en", "fr"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://pixculler.idealy.ch/#jeffrey-brignoli"}, "publisher": {"@id": "https://pixculler.idealy.ch/#jeffrey-brignoli"}, "sameAs": ["https://apps.microsoft.com/detail/9n6wv393b3pl", "https://www.producthunt.com/products/pixculler"]}]}</script>
+  <link rel="preload" href="../assets/fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/site.js" defer></script>
 </head>
-<body>
-  <div class="wrap">
-    <header class="nav">
+<body class="home">
+  <header class="nav glass" data-lens>
       <a class="brand" href="/fr/">
         <img class="logo-img" src="../assets/img/pixculler-icon-96.png" alt="" />
         PixCuller
       </a>
       <nav class="links">
-        <a href="#features">Pourquoi PixCuller</a>
-        <a href="privacy.html">Confidentialité</a>
+        <a class="nav-wide" href="#features">Pourquoi PixCuller</a>
         <a href="faq.html">FAQ</a>
         <a href="blog.html">Blog</a>
-        <div class="lang-switch"><a href="/">EN</a><a href="/fr/" class="active">FR</a><a href="/it/">IT</a><a href="/de/">DE</a><a href="/es/">ES</a></div>
+        <details class="menu lang-menu">
+          <summary aria-label="Français">FR</summary>
+          <div class="menu-panel"><a href="/" lang="en">English</a><a href="/fr/" lang="fr" aria-current="true">Français</a><a href="/it/" lang="it">Italiano</a><a href="/de/" lang="de">Deutsch</a><a href="/es/" lang="es">Español</a></div>
+        </details>
       </nav>
     </header>
 
+  <main>
     <section class="hero">
-      <h1>Voyez les photos de votre iPhone en grand sur Mac ou PC, puis triez-les et supprimez-les</h1>
-      <p class="subtitle">
-        PixCuller est une application gratuite pour Mac (Apple Silicon) et Windows. Branchez votre iPhone ou votre téléphone Android avec un câble USB : sa pellicule s'ouvre en grand sur l'écran de votre ordinateur, où vous pouvez vraiment juger chaque photo. Les photos similaires sont regroupées pour les comparer côte à côte. Marquez ce dont vous ne voulez plus et PixCuller le supprime sur le téléphone lui-même, en gardant une copie sur votre ordinateur pendant 30 jours. Sans compte, rien n'est envoyé en ligne.
-      </p>
-      <div class="cta-row">
+      <div class="hero-photo"><img class="" src="../assets/photos/spring-1200.webp" srcset="../assets/photos/spring-1200.webp 1200w, ../assets/photos/spring-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="" fetchpriority="high" /></div>
+      <div class="hero-text">
+        <h1>Voyez les photos de votre iPhone en grand sur Mac ou PC, <span>puis triez-les et supprimez-les</span></h1>
+        <div class="cta-row">
         <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">Télécharger gratuitement pour Mac</a>
-        <details class="dl-menu">
-          <summary class="btn btn-primary">Télécharger gratuitement pour Windows <span aria-hidden="true">▾</span></summary>
-          <div class="dl-options">
+        <details class="menu dl-menu">
+          <summary class="btn btn-secondary">Télécharger gratuitement pour Windows</summary>
+          <div class="menu-panel">
             <a href="https://apps.microsoft.com/detail/9n6wv393b3pl" target="_blank" rel="noopener">Microsoft Store (recommandé)</a>
             <a href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">Télécharger le .zip (x64)</a>
             <a href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip" rel="noopener">Télécharger le .zip (ARM64)</a>
           </div>
         </details>
       </div>
-      <p class="trust">Sans compte · Fonctionne en local · Photos supprimées conservées 30 jours</p>
+        <p class="trust">Sans compte · Fonctionne en local · Photos supprimées conservées 30 jours</p>
+      </div>
+      <div class="strip glass" data-lens hidden><button type="button" data-photo="../assets/photos/spring" aria-label="Photo 1" aria-pressed="true"><img src="../assets/photos/spring-thumb.webp" width="160" height="160" alt="" /></button><button type="button" data-photo="../assets/photos/canyon" aria-label="Photo 2" aria-pressed="false"><img src="../assets/photos/canyon-thumb.webp" width="160" height="160" alt="" /></button><button type="button" data-photo="../assets/photos/arch" aria-label="Photo 3" aria-pressed="false"><img src="../assets/photos/arch-thumb.webp" width="160" height="160" alt="" /></button><button type="button" data-photo="../assets/photos/citadel" aria-label="Photo 4" aria-pressed="false"><img src="../assets/photos/citadel-thumb.webp" width="160" height="160" alt="" /></button><button type="button" data-photo="../assets/photos/bay" aria-label="Photo 5" aria-pressed="false"><img src="../assets/photos/bay-thumb.webp" width="160" height="160" alt="" /></button><button type="button" data-photo="../assets/photos/cliffs" aria-label="Photo 6" aria-pressed="false"><img src="../assets/photos/cliffs-thumb.webp" width="160" height="160" alt="" /></button></div>
+    </section>
 
+    <div class="wrap">
       <div class="hero-shot">
         <a class="window-frame" href="../assets/screenshots/pixculler-iphone-fr-light.jpg" target="_blank" rel="noopener">
           <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/pixculler-iphone-fr-dark.webp" /><img src="../assets/screenshots/pixculler-iphone-fr-light.webp" width="1800" height="1205" alt="PixCuller affichant les photos d'un iPhone branché en USB, avec des pastilles sur les photos similaires" /></picture>
         </a>
         <img class="iphone-frame" src="../assets/screenshots/iphone-frame.webp" width="520" height="1098" alt="" />
       </div>
-    </section>
+      <p class="subtitle">
+        PixCuller est une application gratuite pour Mac (Apple Silicon) et Windows. Branchez votre iPhone ou votre téléphone Android avec un câble USB : sa pellicule s'ouvre en grand sur l'écran de votre ordinateur, où vous pouvez vraiment juger chaque photo. Les photos similaires sont regroupées pour les comparer côte à côte. Marquez ce dont vous ne voulez plus et PixCuller le supprime sur le téléphone lui-même, en gardant une copie sur votre ordinateur pendant 30 jours. Sans compte, rien n'est envoyé en ligne.
+      </p>
 
-    <section id="connexion">
-      <h2>Comment ça marche</h2>
-      <div class="features">
+      <section id="connexion">
+        <h2>Comment ça marche</h2>
+        <div class="steps">
         <div class="feature-card">
           <h3>1. Branchez</h3>
           <p>Reliez votre iPhone ou votre téléphone Android à votre Mac ou PC par câble USB. Sur un iPhone, déverrouillez-le et touchez Se fier. Rien à installer sur le téléphone.</p>
@@ -89,12 +98,19 @@
           <h3>4. Supprimez sur le téléphone</h3>
           <p>PixCuller supprime les photos marquées directement sur le téléphone par le câble, des centaines à la fois. Une copie de chacune reste 30 jours sur votre ordinateur : une erreur se rattrape.</p>
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+    </div>
 
     <section id="apercu">
-      <h2>Un aperçu de l'app</h2>
-      <div class="screens-grid">
+      <div class="wrap shots-head">
+        <h2>Un aperçu de l'app</h2>
+        <div class="shots-nav" hidden>
+          <button type="button" class="round" data-dir="-1" aria-label="Capture précédente">‹</button>
+          <button type="button" class="round" data-dir="1" aria-label="Capture suivante">›</button>
+        </div>
+      </div>
+      <div class="shots">
         <figure>
           <a class="window-frame" href="../assets/screenshots/pixculler-backups-fr-light.jpg" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/pixculler-backups-fr-dark.webp" /><img src="../assets/screenshots/pixculler-backups-fr-light.webp" width="1800" height="1205" alt="Les photos déjà sauvegardées sur votre ordinateur sont encadrées de vert : ajoutez vos dossiers de sauvegarde, PixCuller retrouve les copies identiques." loading="lazy" /></picture></a>
           <figcaption>Les photos déjà sauvegardées sur votre ordinateur sont encadrées de vert : ajoutez vos dossiers de sauvegarde, PixCuller retrouve les copies identiques.</figcaption>
@@ -118,10 +134,12 @@
       </div>
     </section>
 
+
+    <div class="wrap">
     <section id="compare" class="home-text">
       <h2>PixCuller, Photos et Capture d'image : la différence</h2>
       <p>Les outils intégrés à votre ordinateur importent les photos d'un téléphone et, parfois, les suppriment. Ils sont faits pour copier, pas pour décider quoi garder : Photos importe une copie, tandis que Capture d'image sur Mac et l'Explorateur de fichiers sous Windows affichent les fichiers dans une longue liste, sans regroupement par voyage ni comparaison de photos similaires.</p>
-      <ul>
+      <ul class="rows">
         <li><strong>Voir avant de décider :</strong> les photos du téléphone s'ouvrent en grand, sur tout l'écran.</li>
         <li><strong>Comparer :</strong> les photos similaires sont regroupées, jusqu'à six côte à côte.</li>
         <li><strong>Supprimer sur le téléphone :</strong> en masse, par le câble USB, depuis un Mac ou un PC Windows (avec Photos iCloud désactivé sur un iPhone).</li>
@@ -133,48 +151,69 @@
 
     <section id="features">
       <h2>Conçu pour vider une pellicule sur grand écran</h2>
-      <div class="features">
-        <div class="feature-card">
-          <h3>Déjà sauvegardée ? Vous le voyez</h3>
-          <p>Ajoutez vos dossiers de sauvegarde : les photos qui ont déjà une copie identique sur votre ordinateur sont encadrées de vert, vous savez ce qui peut partir sans risque.</p>
+      <div class="tiles">
+        <div class="tile">
+          
+          <div class="tile-text">
+            <h3>Déjà sauvegardée ? Vous le voyez</h3>
+            <p>Ajoutez vos dossiers de sauvegarde : les photos qui ont déjà une copie identique sur votre ordinateur sont encadrées de vert, vous savez ce qui peut partir sans risque.</p>
+          </div>
         </div>
-        <div class="feature-card">
-          <h3>Android aussi, sur Mac</h3>
-          <p>Branchez un téléphone Android avec son câble USB et triez-le de la même façon : rien à installer sur le téléphone.</p>
+        <div class="tile">
+          
+          <div class="tile-text">
+            <h3>Android aussi, sur Mac</h3>
+            <p>Branchez un téléphone Android avec son câble USB et triez-le de la même façon : rien à installer sur le téléphone.</p>
+          </div>
         </div>
-        <div class="feature-card">
-          <h3>Voyages, les plus lourds d'abord</h3>
-          <p>Votre photothèque est regroupée par voyage avec la place que chacun occupe : vous commencez par ce qui pèse le plus.</p>
+        <div class="tile tile-photo">
+          <img class="" src="../assets/photos/valley-1200.webp" srcset="../assets/photos/valley-1200.webp 1200w, ../assets/photos/valley-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="" loading="lazy" />
+          <div class="tile-text glass">
+            <h3>Voyages, les plus lourds d'abord</h3>
+            <p>Votre photothèque est regroupée par voyage avec la place que chacun occupe : vous commencez par ce qui pèse le plus.</p>
+          </div>
         </div>
-        <div class="feature-card">
-          <h3>Cherchez par lieu ou par date</h3>
-          <p>« Milan », « août 2026 », « 11.02.2025 » : tapez-le et retrouvez les photos, hors ligne, grâce à leur GPS. Un bouton calendrier filtre par période.</p>
+        <div class="tile">
+          <div class="tile-shot tile-search"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/pixculler-search-fr-dark.webp" /><img src="../assets/screenshots/pixculler-search-fr-light.webp" width="1800" height="1205" alt="" loading="lazy" /></picture></div>
+          <div class="tile-text">
+            <h3>Cherchez par lieu ou par date</h3>
+            <p>« Milan », « août 2026 », « 11.02.2025 » : tapez-le et retrouvez les photos, hors ligne, grâce à leur GPS. Un bouton calendrier filtre par période.</p>
+          </div>
         </div>
-        <div class="feature-card">
-          <h3>Fonctionne sur n'importe quel dossier</h3>
-          <p>Ouvrez un dossier ou un disque externe pour trier de la même façon de vieilles sauvegardes et des cartes d'appareil photo.</p>
+        <div class="tile">
+          <div class="tile-shot tile-grid"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screenshots/pixculler-grid-fr-dark.webp" /><img src="../assets/screenshots/pixculler-grid-fr-light.webp" width="1800" height="1205" alt="" loading="lazy" /></picture></div>
+          <div class="tile-text">
+            <h3>Fonctionne sur n'importe quel dossier</h3>
+            <p>Ouvrez un dossier ou un disque externe pour trier de la même façon de vieilles sauvegardes et des cartes d'appareil photo.</p>
+          </div>
         </div>
-        <div class="feature-card">
-          <h3>Rien ne quitte votre ordinateur</h3>
-          <p>Aucune photo ni position GPS n'est envoyée où que ce soit. Pas de compte, pas de cloud.</p>
+        <div class="tile tile-photo">
+          <img class="" src="../assets/photos/hoodoos-1200.webp" srcset="../assets/photos/hoodoos-1200.webp 1200w, ../assets/photos/hoodoos-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="" loading="lazy" />
+          <div class="tile-text glass">
+            <h3>Rien ne quitte votre ordinateur</h3>
+            <p>Aucune photo ni position GPS n'est envoyée où que ce soit. Pas de compte, pas de cloud.</p>
+          </div>
         </div>
       </div>
     </section>
+    </div>
 
-    <section>
-      <div class="privacy-strip">
+    <section class="band">
+      <img class="" src="../assets/photos/double-arch-1200.webp" srcset="../assets/photos/double-arch-1200.webp 1200w, ../assets/photos/double-arch-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="" loading="lazy" />
+      <div class="band-panel glass">
         <h2>Supprimez depuis votre ordinateur</h2>
         <p><strong>iPhone :</strong> un câble USB suffit. Les photos sont supprimées directement sur l'iPhone, sans passer par « Supprimés récemment ». Il faut un PC Windows 10/11 ou un Mac, avec Photos iCloud désactivé sur l'iPhone.</p>
         <p><strong>Android :</strong> même principe, sans rien installer sur le téléphone. PC Windows 10/11 ou Mac.</p>
         <p><strong>Filet de sécurité :</strong> par défaut, PixCuller garde 30 jours une copie de chaque photo supprimée dans « PixCuller Trash » (dossier Images). Dans un dossier de l'ordinateur, les fichiers vont à la Corbeille.</p>
         <p><a href="faq.html">Conditions et détails dans la FAQ</a></p>
       </div>
-      <p style="text-align:center;">Et aussi : vos photos regroupées par voyage, avec la place que chacun occupe.</p>
     </section>
 
+    <div class="wrap">
+    <p class="also">Et aussi : vos photos regroupées par voyage, avec la place que chacun occupe.</p>
     <section id="requirements" class="home-text">
       <h2>Configuration requise</h2>
-      <ul>
+      <ul class="rows">
         <li><strong>Mac :</strong> un Mac avec puce Apple Silicon. Signé et notarisé par Apple.</li>
         <li><strong>Windows :</strong> Windows 10 ou 11, 64 bits (x64) ou ARM64, depuis le Microsoft Store ou en .zip. Le .zip n'est pas encore signé : SmartScreen peut afficher un avertissement au premier lancement.</li>
         <li><strong>iPhone :</strong> un câble USB. Pour supprimer depuis l'ordinateur, Photos iCloud doit être désactivé sur l'iPhone. Sous Windows, installez l'app gratuite Appareils Apple du Microsoft Store.</li>
@@ -185,32 +224,50 @@
 
     <section id="quick" class="home-text">
       <h2>Réponses rapides</h2>
-      <h3>La suppression est-elle définitive ?</h3>
-      <p>Sur le téléphone, oui : les photos supprimées par USB ne passent pas par « Supprimés récemment ». C'est pourquoi PixCuller garde par défaut une copie de chacune sur votre ordinateur pendant 30 jours.</p>
-      <h3>Et si Photos iCloud est activé ?</h3>
-      <p>Vous pouvez quand même voir, trier et comparer. Pour supprimer depuis l'ordinateur, désactivez Photos iCloud sur l'iPhone, ou supprimez dans l'app Photos de l'iPhone.</p>
-      <h3>Mes photos originales sont-elles modifiées ?</h3>
-      <p>Non. PixCuller lit seulement vos photos pour les montrer et les comparer. La seule modification est la suppression que vous confirmez.</p>
+      <div class="quick">
+      <div><h3>La suppression est-elle définitive ?</h3>
+      <p>Sur le téléphone, oui : les photos supprimées par USB ne passent pas par « Supprimés récemment ». C'est pourquoi PixCuller garde par défaut une copie de chacune sur votre ordinateur pendant 30 jours.</p></div>
+      <div><h3>Et si Photos iCloud est activé ?</h3>
+      <p>Vous pouvez quand même voir, trier et comparer. Pour supprimer depuis l'ordinateur, désactivez Photos iCloud sur l'iPhone, ou supprimez dans l'app Photos de l'iPhone.</p></div>
+      <div><h3>Mes photos originales sont-elles modifiées ?</h3>
+      <p>Non. PixCuller lit seulement vos photos pour les montrer et les comparer. La seule modification est la suppression que vous confirmez.</p></div>
+      </div>
       <p><a href="faq.html">Toutes les questions →</a></p>
     </section>
 
     <section id="guides">
       <h2>Guides pour trier vos photos sur ordinateur</h2>
-      <div class="features">
-        <div class="feature-card">
-          <h3><a href="blog-sort-iphone-photos-on-mac-or-pc.html">Comment trier et supprimer les photos de son iPhone depuis un Mac ou un PC</a></h3>
-        </div>
-        <div class="feature-card">
-          <h3><a href="blog-find-duplicate-photos-on-mac-or-windows.html">Comment trouver, trier et supprimer les photos en double et similaires sur Mac ou Windows</a></h3>
-        </div>
-        <div class="feature-card">
-          <h3><a href="blog-sort-photo-folder-external-drive.html">Comment trier un gros dossier de photos, ou tout un disque dur externe, et supprimer le superflu</a></h3>
-        </div>
-        <div class="feature-card">
-          <h3><a href="blog-sort-android-photos-on-mac-or-pc.html">Comment trier et supprimer les photos de son téléphone Android depuis un Mac ou un PC</a></h3>
-        </div>
+      <ul class="guides">
+        <li><a href="blog-sort-iphone-photos-on-mac-or-pc.html">Comment trier et supprimer les photos de son iPhone depuis un Mac ou un PC</a></li>
+        <li><a href="blog-find-duplicate-photos-on-mac-or-windows.html">Comment trouver, trier et supprimer les photos en double et similaires sur Mac ou Windows</a></li>
+        <li><a href="blog-sort-photo-folder-external-drive.html">Comment trier un gros dossier de photos, ou tout un disque dur externe, et supprimer le superflu</a></li>
+        <li><a href="blog-sort-android-photos-on-mac-or-pc.html">Comment trier et supprimer les photos de son téléphone Android depuis un Mac ou un PC</a></li>
+      </ul>
+    </section>
+    </div>
+
+    <section class="band band-end">
+      <img class="" src="../assets/photos/beach-1200.webp" srcset="../assets/photos/beach-1200.webp 1200w, ../assets/photos/beach-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="" loading="lazy" />
+      <div class="band-end-text">
+        <h2>Gratuit, vraiment</h2>
+        <p>Ni abonnement, ni achat intégré, ni compte.</p>
+        
+        <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">Télécharger gratuitement pour Mac</a>
+        <details class="menu dl-menu">
+          <summary class="btn btn-secondary">Télécharger gratuitement pour Windows</summary>
+          <div class="menu-panel">
+            <a href="https://apps.microsoft.com/detail/9n6wv393b3pl" target="_blank" rel="noopener">Microsoft Store (recommandé)</a>
+            <a href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">Télécharger le .zip (x64)</a>
+            <a href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-arm64.zip" rel="noopener">Télécharger le .zip (ARM64)</a>
+          </div>
+        </details>
+      </div>
       </div>
     </section>
+  </main>
+
+  <div class="wrap">
     <p class="byline">Fait par <a href="about.html">Jeffrey Brignoli</a>, développeur indépendant en Suisse · Page mise à jour le 14 décembre 2026 · <a href="https://github.com/brignolij/PixCullerSite/releases" target="_blank" rel="noopener">Versions</a></p>
 
     <footer>
@@ -225,6 +282,5 @@
       </div>
     </footer>
   </div>
-  <script>document.addEventListener('click',e=>{document.querySelectorAll('.dl-menu[open]').forEach(d=>{if(!d.contains(e.target))d.open=false})})</script>
 </body>
 </html>

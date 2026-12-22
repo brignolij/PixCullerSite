@@ -3,7 +3,7 @@
 
 BLOG_UI = dict(
     nav="Blog", privacy="Privacy", more="Continua a leggere",
-    cta_mac="💻 Scarica PixCuller per Mac", cta_win="🪟 Scarica PixCuller per Windows",
+    cta_mac="Scarica PixCuller per Mac", cta_win="Scarica PixCuller per Windows",
     twin_android="Usi un telefono Android? Leggi la guida per Android:",
     twin_iphone="Usi un iPhone? Leggi la guida per iPhone:",
     index={

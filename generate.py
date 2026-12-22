@@ -139,12 +139,25 @@ def software_app_ld_json(name, description, url, image_url, operating_system, pr
     return f'  <script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>'
 
 def lang_switcher(current_lang, page):
-    items = []
-    for l in LANGS:
-        href = path_for(l, page, current_lang)
-        cls = ' class="active"' if l == current_lang else ""
-        items.append(f'<a href="{href}"{cls}>{l.upper()}</a>')
-    return '<div class="lang-switch">' + "".join(items) + '</div>'
+    items = "".join(f'<a href="{path_for(l, page, current_lang)}" lang="{l}"{" aria-current=\"true\"" if l == current_lang else ""}>{LANG_NAMES[l]}</a>' for l in LANGS)
+    return f'''<details class="menu lang-menu">
+          <summary aria-label="{LANG_NAMES[current_lang]}">{current_lang.upper()}</summary>
+          <div class="menu-panel">{items}</div>
+        </details>'''
+
+def site_nav(lang, page):
+    """The floating glass bar at the top of every page."""
+    link = lambda target, label: f'<a href="{path_for(lang, target, lang)}"{" aria-current=\"page\"" if target == page else ""}>{label}</a>'
+    features = f'<a class="nav-wide" href="#features">{DESKTOP[lang]["nav_features"]}</a>' if page == "index.html" else ""
+    return f'''<header class="nav glass" data-lens>
+      {brand_html(lang)}
+      <nav class="links">
+        {features}
+        {link("faq.html", "FAQ")}
+        {link("blog.html", BLOG_UI[lang]["nav"])}
+        {lang_switcher(lang, page)}
+      </nav>
+    </header>'''
 
 # ---------------------------------------------------------------------------
 # Content dictionaries
@@ -594,19 +607,13 @@ def render_privacy(lang):
   <link rel="icon" type="image/png" href="{a("assets/img/favicon-pixculler.png")}" />
 {hreflang_links(lang, 'privacy.html')}
 {seo_meta(lang, 'privacy.html', d['title'], d['desc'], "assets/img/pixculler-icon.png")}
+  <link rel="preload" href="{a('assets/fonts/instrument-sans-bold.woff2')}" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{a('assets/style.css')}" />
+  <script src="{a('assets/site.js')}" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
-      {brand_html(lang)}
-      <nav class="links">
-        <a href="{path_for(lang, 'index.html', lang)}">{d['nav_home']}</a>
-        <a href="{path_for(lang, 'faq.html', lang)}">FAQ</a>
-        <a href="{path_for(lang, 'blog.html', lang)}">{BLOG_UI[lang]['nav']}</a>
-        {lang_switcher(lang, 'privacy.html')}
-      </nav>
-    </header>
+    {site_nav(lang, 'privacy.html')}
 
     <div class="legal">
       <h1>{d['h1']}</h1>
@@ -680,30 +687,6 @@ PRICING = {
     note="PixCuller funciona solo: ninguna otra app que comprar ni instalar.",
 ),
 }
-
-def render_pricing(lang):
-    """Pricing section shared by the iOS and desktop pages; empty until SHOW_PRICING is turned on."""
-    if not SHOW_PRICING:
-        return ""
-    d = PRICING[lang]
-    cards = "\n".join(
-        f'''        <div class="feature-card">
-          <h3>{name}</h3>
-          <p><strong>{price}</strong></p>
-          <p>{text}</p>
-        </div>''' for name, price, text in d["plans"]
-    )
-    return f'''    <section id="tarifs">
-      <h2>{d['h2']}</h2>
-      <p style="text-align:center;">{d['intro']}</p>
-      <div class="features">
-{cards}
-      </div>
-      <p style="text-align:center; font-size:14px;">{d['note']}</p>
-    </section>
-
-'''
-
 
 # Real screenshots of the PixCuller window (light and dark theme, sample photos), one set per language:
 # assets/screenshots/pixculler-{iphone,backups,search,review,compare,android}-{lang}-{light,dark}.jpg
@@ -783,8 +766,14 @@ def render_desktop_shots(lang):
         </figure>''' for key, caption in d["items"]
     )
     return f'''    <section id="apercu">
-      <h2>{d['h2']}</h2>
-      <div class="screens-grid">
+      <div class="wrap shots-head">
+        <h2>{d['h2']}</h2>
+        <div class="shots-nav" hidden>
+          <button type="button" class="round" data-dir="-1" aria-label="{PREV_NEXT[lang][0]}">‹</button>
+          <button type="button" class="round" data-dir="1" aria-label="{PREV_NEXT[lang][1]}">›</button>
+        </div>
+      </div>
+      <div class="shots">
 {figures}
       </div>
     </section>
@@ -799,7 +788,7 @@ def render_compare(lang, d):
     return f'''    <section id="compare" class="home-text">
       <h2>{d['compare_h2']}</h2>
       <p>{d['compare_intro']}</p>
-      <ul>
+      <ul class="rows">
 {items}
       </ul>
       <p>{d['compare_end']}</p>
@@ -813,7 +802,7 @@ def render_requirements(lang, d):
     items = "\n".join(f"        <li>{x}</li>" for x in d["req_items"])
     return f'''    <section id="requirements" class="home-text">
       <h2>{d['req_h2']}</h2>
-      <ul>
+      <ul class="rows">
 {items}
       </ul>
     </section>
@@ -823,10 +812,12 @@ def render_requirements(lang, d):
 def render_quick(lang, d):
     if "quick_items" not in d:
         return ""
-    qa = "\n".join(f"      <h3>{q}</h3>\n      <p>{a}</p>" for q, a in d["quick_items"])
+    qa = "\n".join(f"      <div><h3>{q}</h3>\n      <p>{a}</p></div>" for q, a in d["quick_items"])
     return f'''    <section id="quick" class="home-text">
       <h2>{d['quick_h2']}</h2>
+      <div class="quick">
 {qa}
+      </div>
       <p><a href="{path_for(lang, 'faq.html', lang)}">{d['quick_link']} →</a></p>
     </section>
 
@@ -841,6 +832,45 @@ def render_byline(lang, d):
     return f'    <p class="byline">{text}</p>\n'
 
 
+# Sample photos behind the hero (assets/photos/<name>-{1200,2400,thumb}.webp); the first one is the opening photo.
+HERO_PHOTOS = ["spring", "canyon", "arch", "citadel", "bay", "cliffs"]
+PHOTO_WORD = {"en": "Photo", "fr": "Photo", "it": "Foto", "de": "Foto", "es": "Foto"}
+PREV_NEXT = {"en": ("Previous screenshot", "Next screenshot"), "fr": ("Capture précédente", "Capture suivante"),
+             "it": ("Schermata precedente", "Schermata successiva"), "de": ("Vorheriger Screenshot", "Nächster Screenshot"),
+             "es": ("Captura anterior", "Captura siguiente")}
+
+def photo(lang, name, cls="", attrs='loading="lazy"'):
+    """Decorative full-width sample photo."""
+    a = lambda size: asset_path(lang, f"assets/photos/{name}-{size}.webp")
+    return (f'<img class="{cls}" src="{a(1200)}" srcset="{a(1200)} 1200w, {a(2400)} 2400w" sizes="100vw" '
+            f'width="2400" height="1800" alt="" {attrs} />')
+
+def render_strip(lang):
+    """The hero's filmstrip, as in the app's viewer: a click shows that photo full width (assets/site.js)."""
+    thumbs = "".join(
+        f'''<button type="button" data-photo="{asset_path(lang, f"assets/photos/{n}")}" aria-label="{PHOTO_WORD[lang]} {i}" aria-pressed="{"true" if i == 1 else "false"}"><img src="{asset_path(lang, f"assets/photos/{n}-thumb.webp")}" width="160" height="160" alt="" /></button>'''
+        for i, n in enumerate(HERO_PHOTOS, 1))
+    return f'<div class="strip glass" data-lens hidden>{thumbs}</div>'
+
+def render_downloads(lang, d):
+    return f'''<div class="cta-row">
+        <a class="btn btn-primary" href="{PIXCULLER_DOWNLOAD_URL}" rel="noopener">{d['cta_download']}</a>
+        <details class="menu dl-menu">
+          <summary class="btn btn-secondary">{d['cta_download_windows']}</summary>
+          <div class="menu-panel">
+            <a href="{MS_STORE_URL}" target="_blank" rel="noopener">{d['dl_store']}</a>
+            <a href="{PIXCULLER_WINDOWS_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']} (x64)</a>
+            <a href="{PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']} (ARM64)</a>
+          </div>
+        </details>
+      </div>'''
+
+def render_h1(text):
+    """The first clause is the promise, set big; what follows the comma ("then sort and delete them") is set smaller."""
+    main, comma, rest = text.partition(", ")
+    return f"{main}{comma}<span>{rest}</span>" if rest else text
+
+
 def render_pixculler_home(lang):
     d = DESKTOP[lang]
     a = lambda rel: asset_path(lang, rel)
@@ -849,7 +879,18 @@ def render_pixculler_home(lang):
           <p>{t[2]}</p>
         </div>'''
     steps_html = "\n".join(card(t) for t in d["steps"])
-    features_html = "\n".join(card(t) for t in d["features"])
+    tile_photos = {2: "valley", 5: "hoodoos"}
+    tile_shots = {3: "search", 4: "grid"}  # a zoomed detail of that screenshot (.tile-shot in style.css)
+    features_html = "\n".join(
+        f'''        <div class="tile{' tile-photo' if i in tile_photos else ''}">
+          {photo(lang, tile_photos[i]) if i in tile_photos else f'<div class="tile-shot tile-{tile_shots[i]}">{render_shot(lang, tile_shots[i], "")}</div>' if i in tile_shots else ''}
+          <div class="tile-text{' glass' if i in tile_photos else ''}">
+            <h3>{t[1]}</h3>
+            <p>{t[2]}</p>
+          </div>
+        </div>''' for i, t in enumerate(d["features"]))
+    # The languages without a requirements section say here what the price covers.
+    pricing_details = "" if "req_items" in d else f"<p>{PRICING[lang]['plans'][0][2]} {PRICING[lang]['note']}</p>"
     strip_html = "\n".join(f"        <p>{p}</p>" for p in d["strip_items"])
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -863,74 +904,79 @@ def render_pixculler_home(lang):
 {seo_meta(lang, 'index.html', d['title'], d['desc'], 'assets/img/pixculler-icon.png')}
   <script src="{a('assets/lightbox.js')}" defer></script>
 {home_graph_ld(lang, d['desc'])}
+  <link rel="preload" href="{a('assets/fonts/instrument-sans-bold.woff2')}" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{a('assets/style.css')}" />
+  <script src="{a('assets/site.js')}" defer></script>
 </head>
-<body>
-  <div class="wrap">
-    <header class="nav">
-      <a class="brand" href="{path_for(lang, 'index.html', lang)}">
-        <img class="logo-img" src="{a('assets/img/pixculler-icon-96.png')}" alt="" />
-        PixCuller
-      </a>
-      <nav class="links">
-        <a href="#features">{d['nav_features']}</a>
-        <a href="{path_for(lang, 'privacy.html', lang)}">{d['nav_privacy']}</a>
-        <a href="{path_for(lang, 'faq.html', lang)}">FAQ</a>
-        <a href="{path_for(lang, 'blog.html', lang)}">{BLOG_UI[lang]['nav']}</a>
-        {lang_switcher(lang, 'index.html')}
-      </nav>
-    </header>
+<body class="home">
+  {site_nav(lang, 'index.html')}
 
+  <main>
     <section class="hero">
-      <h1>{d['h1']}</h1>
-      <p class="subtitle">
-        {d['subtitle']}
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="{PIXCULLER_DOWNLOAD_URL}" rel="noopener">{d['cta_download']}</a>
-        <details class="dl-menu">
-          <summary class="btn btn-primary">{d['cta_download_windows']} <span aria-hidden="true">▾</span></summary>
-          <div class="dl-options">
-            <a href="{MS_STORE_URL}" target="_blank" rel="noopener">{d['dl_store']}</a>
-            <a href="{PIXCULLER_WINDOWS_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']} (x64)</a>
-            <a href="{PIXCULLER_WINDOWS_ARM_DOWNLOAD_URL}" rel="noopener">{d['dl_zip']} (ARM64)</a>
-          </div>
-        </details>
+      <div class="hero-photo">{photo(lang, HERO_PHOTOS[0], attrs='fetchpriority="high"')}</div>
+      <div class="hero-text">
+        <h1>{render_h1(d['h1'])}</h1>
+        {render_downloads(lang, d)}
+        <p class="trust">{d['trust']}</p>
       </div>
-      <p class="trust">{d['trust']}</p>
+      {render_strip(lang)}
+    </section>
 
+    <div class="wrap">
       <div class="hero-shot">
         <a class="window-frame" href="{a(f'assets/screenshots/pixculler-iphone-{lang}-light.jpg')}" target="_blank" rel="noopener">
           {render_shot(lang, 'iphone', SHOTS[lang]['grid_alt'], lazy=False)}
         </a>
         <img class="iphone-frame" src="{a('assets/screenshots/iphone-frame.webp')}" width="520" height="1098" alt="" />
       </div>
-    </section>
+      <p class="subtitle">
+        {d['subtitle']}
+      </p>
 
-    <section id="connexion">
-      <h2>{d['steps_h2']}</h2>
-      <div class="features">
+      <section id="connexion">
+        <h2>{d['steps_h2']}</h2>
+        <div class="steps">
 {steps_html}
-      </div>
-    </section>
+        </div>
+      </section>
+    </div>
 
-{render_desktop_shots(lang)}{render_compare(lang, d)}    <section id="features">
+{render_desktop_shots(lang)}
+    <div class="wrap">
+{render_compare(lang, d)}    <section id="features">
       <h2>{d['features_h2']}</h2>
-      <div class="features">
+      <div class="tiles">
 {features_html}
       </div>
     </section>
+    </div>
 
-{render_pricing(lang) if "req_items" not in d else ""}    <section>
-      <div class="privacy-strip">
+    <section class="band">
+      {photo(lang, 'double-arch')}
+      <div class="band-panel glass">
         <h2>{d['strip_h2']}</h2>
 {strip_html}
         <p><a href="{path_for(lang, 'faq.html', lang)}">{d['strip_link']}</a></p>
       </div>
-      <p style="text-align:center;">{d['also']}</p>
     </section>
 
+    <div class="wrap">
+    <p class="also">{d['also']}</p>
 {render_requirements(lang, d)}{render_quick(lang, d)}{guides_section(lang)}
+    </div>
+
+    <section class="band band-end">
+      {photo(lang, 'beach')}
+      <div class="band-end-text">
+        <h2>{PRICING[lang]['h2']}</h2>
+        <p>{PRICING[lang]['intro']}</p>
+        {pricing_details}
+        {render_downloads(lang, d)}
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
 {render_byline(lang, d)}
     <footer>
       <div>{d['footer_copy']}</div>
@@ -944,7 +990,6 @@ def render_pixculler_home(lang):
       </div>
     </footer>
   </div>
-  <script>document.addEventListener('click',e=>{{document.querySelectorAll('.dl-menu[open]').forEach(d=>{{if(!d.contains(e.target))d.open=false}})}})</script>
 </body>
 </html>
 '''
@@ -1012,18 +1057,13 @@ def render_faq(lang):
 {seo_meta(lang, 'faq.html', d['title'], d['desc'], HERO_IMAGE[SITE].format(lang=lang))}
 {faq_ld_json([(q, link_tokens(a, lang, f'site-{lang}-faq')) for q, a in d['qa']])}
 {APPLE_META[SITE]}
+  <link rel="preload" href="{a('assets/fonts/instrument-sans-bold.woff2')}" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{a('assets/style.css')}" />
+  <script src="{a('assets/site.js')}" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
-      {brand_html(lang)}
-      <nav class="links">
-        <a href="{path_for(lang, 'index.html', lang)}">{d['nav_home']}</a>
-        <a href="{path_for(lang, 'blog.html', lang)}">{BLOG_UI[lang]['nav']}</a>
-        {lang_switcher(lang, 'faq.html')}
-      </nav>
-    </header>
+    {site_nav(lang, 'faq.html')}
 
     <div class="legal">
       <h1>{d['h1']}</h1>
@@ -1073,18 +1113,13 @@ def blog_head(lang, page, d, ld=""):
 {seo_meta(lang, page, d['title'], d['desc'], HERO_IMAGE[SITE].format(lang=lang), og_type="article" if ld else "website")}
 {ld}
 {APPLE_META[SITE]}
+  <link rel="preload" href="{a('assets/fonts/instrument-sans-bold.woff2')}" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{a('assets/style.css')}" />
+  <script src="{a('assets/site.js')}" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
-      {brand_html(lang)}
-      <nav class="links">
-        <a href="{path_for(lang, 'faq.html', lang)}">FAQ</a>
-        <a href="{path_for(lang, 'blog.html', lang)}">{BLOG_UI[lang]['nav']}</a>
-        {lang_switcher(lang, page)}
-      </nav>
-    </header>
+    {site_nav(lang, page)}
 '''
 
 def blog_foot(lang):
@@ -1119,16 +1154,11 @@ def blog_cards(lang):
 
 def guides_section(lang):
     """The product's guides on its home page: titles only, as internal links so the articles get crawled."""
-    cards = "\n".join(
-        f'''        <div class="feature-card">
-          <h3><a href="{path_for(lang, f"blog-{p['slug']}.html", lang)}">{p['h1']}</a></h3>
-        </div>''' for p in blog_posts(lang)
-    )
     return f'''    <section id="guides">
       <h2>{BLOG_UI[lang]['index'][SITE]['h1']}</h2>
-      <div class="features">
-{cards}
-      </div>
+      <ul class="guides">
+{guide_links(lang)}
+      </ul>
     </section>'''
 
 def guide_links(lang, skip=None):
@@ -1154,9 +1184,9 @@ assert human_date("de", "2026-11-05") == "5. November 2026" and human_date("en",
 def render_blog_index(lang):
     ui = BLOG_UI[lang]["index"][SITE]
     return (blog_head(lang, "blog.html", ui) + f'''
-    <section>
+    <section class="blog-index">
       <h1>{ui['h1']}</h1>
-      <p style="text-align:center;">{ui['intro']}</p>
+      <p>{ui['intro']}</p>
       <div class="features">
 {blog_cards(lang)}
       </div>
@@ -1520,8 +1550,8 @@ write("404.html", f'''<!DOCTYPE html>
   <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
-  <main>
-    <section style="text-align:center;">
+  <main class="wrap">
+    <section class="blog-index">
       <h1>Page not found</h1>
       <p>This page does not exist or has moved.</p>
       <p><a href="/">PixCuller</a> · <a href="/fr/">Français</a> · <a href="/it/">Italiano</a> · <a href="/de/">Deutsch</a> · <a href="/es/">Español</a></p>

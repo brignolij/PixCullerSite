@@ -26,25 +26,31 @@
   <meta name="twitter:image" content="https://pixculler.idealy.ch/assets/screenshots/pixculler-iphone-es-light.jpg" />
 
 
+  <link rel="preload" href="../assets/fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/site.js" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
+    <header class="nav glass" data-lens>
       <a class="brand" href="/es/">
         <img class="logo-img" src="../assets/img/pixculler-icon-96.png" alt="" />
         PixCuller
       </a>
       <nav class="links">
+        
         <a href="faq.html">FAQ</a>
-        <a href="blog.html">Blog</a>
-        <div class="lang-switch"><a href="../blog.html">EN</a><a href="../fr/blog.html">FR</a><a href="../it/blog.html">IT</a><a href="../de/blog.html">DE</a><a href="blog.html" class="active">ES</a></div>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <details class="menu lang-menu">
+          <summary aria-label="Español">ES</summary>
+          <div class="menu-panel"><a href="../blog.html" lang="en">English</a><a href="../fr/blog.html" lang="fr">Français</a><a href="../it/blog.html" lang="it">Italiano</a><a href="../de/blog.html" lang="de">Deutsch</a><a href="blog.html" lang="es" aria-current="true">Español</a></div>
+        </details>
       </nav>
     </header>
 
-    <section>
+    <section class="blog-index">
       <h1>Guías para ordenar tus fotos en el ordenador</h1>
-      <p style="text-align:center;">Por qué una pantalla grande cambia la rapidez con la que ordenas fotos, y cómo aprovecharla para liberar espacio en tu iPhone o móvil Android.</p>
+      <p>Por qué una pantalla grande cambia la rapidez con la que ordenas fotos, y cómo aprovecharla para liberar espacio en tu iPhone o móvil Android.</p>
       <div class="features">
         <div class="feature-card">
           <h3><a href="blog-sort-iphone-photos-on-mac-or-pc.html">Cómo ordenar y borrar las fotos del iPhone para liberar espacio en un Mac o PC</a></h3>
@@ -64,8 +70,8 @@
         </div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">💻 Descarga PixCuller para Mac</a>
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">🪟 Descarga PixCuller para Windows</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">Descarga PixCuller para Mac</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">Descarga PixCuller para Windows</a>
       </div>
     </section>
 

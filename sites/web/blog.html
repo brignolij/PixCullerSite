@@ -26,25 +26,31 @@
   <meta name="twitter:image" content="https://pixculler.idealy.ch/assets/screenshots/pixculler-iphone-en-light.jpg" />
 
 
+  <link rel="preload" href="assets/fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
+    <header class="nav glass" data-lens>
       <a class="brand" href="/">
         <img class="logo-img" src="assets/img/pixculler-icon-96.png" alt="" />
         PixCuller
       </a>
       <nav class="links">
+        
         <a href="faq.html">FAQ</a>
-        <a href="blog.html">Blog</a>
-        <div class="lang-switch"><a href="blog.html" class="active">EN</a><a href="fr/blog.html">FR</a><a href="it/blog.html">IT</a><a href="de/blog.html">DE</a><a href="es/blog.html">ES</a></div>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <details class="menu lang-menu">
+          <summary aria-label="English">EN</summary>
+          <div class="menu-panel"><a href="blog.html" lang="en" aria-current="true">English</a><a href="fr/blog.html" lang="fr">Français</a><a href="it/blog.html" lang="it">Italiano</a><a href="de/blog.html" lang="de">Deutsch</a><a href="es/blog.html" lang="es">Español</a></div>
+        </details>
       </nav>
     </header>
 
-    <section>
+    <section class="blog-index">
       <h1>Guides to sort your photos on a computer</h1>
-      <p style="text-align:center;">Why a big screen changes how fast you can sort photos, and how to use it to clear your iPhone or Android phone.</p>
+      <p>Why a big screen changes how fast you can sort photos, and how to use it to clear your iPhone or Android phone.</p>
       <div class="features">
         <div class="feature-card">
           <h3><a href="blog-sort-iphone-photos-on-mac-or-pc.html">How to sort and delete iPhone photos from a Mac or PC</a></h3>
@@ -64,8 +70,8 @@
         </div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">💻 Download PixCuller for Mac</a>
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">🪟 Download PixCuller for Windows</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">Download PixCuller for Mac</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">Download PixCuller for Windows</a>
       </div>
     </section>
 

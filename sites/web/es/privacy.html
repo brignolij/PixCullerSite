@@ -24,20 +24,25 @@
   <meta name="twitter:title" content="Política de privacidad — PixCuller" />
   <meta name="twitter:description" content="Política de privacidad de PixCuller: tus fotos, vídeos y ubicaciones se quedan en tu ordenador y tu teléfono. Sin cuenta, sin nube, sin subidas." />
   <meta name="twitter:image" content="https://pixculler.idealy.ch/assets/img/pixculler-icon.png" />
+  <link rel="preload" href="../assets/fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/site.js" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
+    <header class="nav glass" data-lens>
       <a class="brand" href="/es/">
         <img class="logo-img" src="../assets/img/pixculler-icon-96.png" alt="" />
         PixCuller
       </a>
       <nav class="links">
-        <a href="/es/">Inicio</a>
+        
         <a href="faq.html">FAQ</a>
         <a href="blog.html">Blog</a>
-        <div class="lang-switch"><a href="../privacy.html">EN</a><a href="../fr/privacy.html">FR</a><a href="../it/privacy.html">IT</a><a href="../de/privacy.html">DE</a><a href="privacy.html" class="active">ES</a></div>
+        <details class="menu lang-menu">
+          <summary aria-label="Español">ES</summary>
+          <div class="menu-panel"><a href="../privacy.html" lang="en">English</a><a href="../fr/privacy.html" lang="fr">Français</a><a href="../it/privacy.html" lang="it">Italiano</a><a href="../de/privacy.html" lang="de">Deutsch</a><a href="privacy.html" lang="es" aria-current="true">Español</a></div>
+        </details>
       </nav>
     </header>
 

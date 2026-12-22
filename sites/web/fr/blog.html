@@ -26,25 +26,31 @@
   <meta name="twitter:image" content="https://pixculler.idealy.ch/assets/screenshots/pixculler-iphone-fr-light.jpg" />
 
 
+  <link rel="preload" href="../assets/fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/site.js" defer></script>
 </head>
 <body>
   <div class="wrap">
-    <header class="nav">
+    <header class="nav glass" data-lens>
       <a class="brand" href="/fr/">
         <img class="logo-img" src="../assets/img/pixculler-icon-96.png" alt="" />
         PixCuller
       </a>
       <nav class="links">
+        
         <a href="faq.html">FAQ</a>
-        <a href="blog.html">Blog</a>
-        <div class="lang-switch"><a href="../blog.html">EN</a><a href="blog.html" class="active">FR</a><a href="../it/blog.html">IT</a><a href="../de/blog.html">DE</a><a href="../es/blog.html">ES</a></div>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <details class="menu lang-menu">
+          <summary aria-label="Français">FR</summary>
+          <div class="menu-panel"><a href="../blog.html" lang="en">English</a><a href="blog.html" lang="fr" aria-current="true">Français</a><a href="../it/blog.html" lang="it">Italiano</a><a href="../de/blog.html" lang="de">Deutsch</a><a href="../es/blog.html" lang="es">Español</a></div>
+        </details>
       </nav>
     </header>
 
-    <section>
+    <section class="blog-index">
       <h1>Guides pour trier vos photos sur ordinateur</h1>
-      <p style="text-align:center;">Pourquoi un grand écran change la vitesse à laquelle vous triez vos photos, et comment s'en servir pour vider votre iPhone ou votre téléphone Android.</p>
+      <p>Pourquoi un grand écran change la vitesse à laquelle vous triez vos photos, et comment s'en servir pour vider votre iPhone ou votre téléphone Android.</p>
       <div class="features">
         <div class="feature-card">
           <h3><a href="blog-sort-iphone-photos-on-mac-or-pc.html">Comment trier et supprimer les photos de son iPhone depuis un Mac ou un PC</a></h3>
@@ -64,8 +70,8 @@
         </div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">💻 Télécharger PixCuller pour Mac</a>
-        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">🪟 Télécharger PixCuller pour Windows</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Desktop.zip" rel="noopener">Télécharger PixCuller pour Mac</a>
+        <a class="btn btn-primary" href="https://github.com/brignolij/PixCullerSite/releases/latest/download/PixCuller-Windows-x64.zip" rel="noopener">Télécharger PixCuller pour Windows</a>
       </div>
     </section>
 
