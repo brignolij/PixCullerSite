@@ -62,9 +62,9 @@ Optionnel : dans **Settings → Pages**, vérifier le domaine `idealy.ch` au niv
    TripSweep est reprise dans toutes les pages (si Google la refuse pour ce domaine, remplacer sa valeur dans
    `seo_meta()` de `generate.py`, ou passer par une propriété « Domaine » `idealy.ch` avec un TXT Infomaniak).
 2. **Sitemaps** → ajouter `sitemap.xml`.
-3. Dans la propriété `tripsweep.idealy.ch`, rien à faire : les anciennes pages sont en `noindex` et sorties du
-   sitemap, elles disparaîtront de l'index d'elles-mêmes. (L'outil « Changement d'adresse » ne sert pas ici : il ne
-   s'applique qu'au déménagement d'un site entier.)
+3. Dans la propriété `tripsweep.idealy.ch`, les anciennes pages `desktop*.html` redirigent ici, sans `noindex` :
+   Google ne reporte leur classement qu'après les avoir relues (vérifier avec l'inspection d'URL). L'outil
+   « Changement d'adresse » ne sert pas ici : il ne s'applique qu'au déménagement d'un site entier.
 4. Bing Webmaster Tools → **Ajouter un site** `https://pixculler.idealy.ch/` (le fichier `BingSiteAuth.xml` est
    publié à la racine ; ou importer depuis Search Console), puis soumettre le sitemap. Ensuite `python3 indexnow.py`.
 

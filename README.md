@@ -75,7 +75,7 @@ les deux zips. Les anciennes releases de `brignolij/TripSweepSite` restent en pl
 ### Redirections depuis l'ancien site
 
 Les pages PixCuller étaient sur `tripsweep.idealy.ch` sous un préfixe `desktop`. Le site TripSweep garde à ces
-adresses de petites pages de redirection (`meta refresh` + `canonical` + `noindex`, GitHub Pages ne fait pas de
+adresses de petites pages de redirection (`meta refresh` + `canonical`, sans `noindex`, GitHub Pages ne fait pas de
 redirection serveur), dans les 5 langues (`/fr/desktop.html` → `https://pixculler.idealy.ch/fr/`, etc.) :
 
 | Ancienne URL (`https://tripsweep.idealy.ch/…`) | Nouvelle URL (`https://pixculler.idealy.ch/…`) |
@@ -83,17 +83,17 @@ redirection serveur), dans les 5 langues (`/fr/desktop.html` → `https://pixcul
 | `/desktop.html` | `/` |
 | `/desktop-faq.html` | `/faq.html` |
 | `/desktop-blog.html` | `/blog.html` |
-| `/desktop-blog-sort-iphone-photos-on-mac.html` | `/blog-sort-iphone-photos-on-mac.html` |
-| `/desktop-blog-sort-iphone-photos-on-pc.html` | `/blog-sort-iphone-photos-on-pc.html` |
-| `/desktop-blog-sort-photos-on-computer.html` | `/blog-sort-photos-on-computer.html` |
-| `/desktop-blog-free-up-iphone-from-mac-or-pc.html` | `/blog-free-up-iphone-from-mac-or-pc.html` |
-| `/desktop-blog-compare-similar-photos-keep-the-best.html` | `/blog-compare-similar-photos-keep-the-best.html` |
-| `/desktop-blog-find-duplicate-photos-on-mac.html` | `/blog-find-duplicate-photos-on-mac.html` |
-| `/desktop-blog-find-duplicate-photos-on-windows.html` | `/blog-find-duplicate-photos-on-windows.html` |
+| `/desktop-blog-sort-iphone-photos-on-mac.html` | `/blog-sort-iphone-photos-on-mac-or-pc.html` |
+| `/desktop-blog-sort-iphone-photos-on-pc.html` | `/blog-sort-iphone-photos-on-mac-or-pc.html` |
+| `/desktop-blog-sort-photos-on-computer.html` | `/blog-sort-photo-folder-external-drive.html` |
+| `/desktop-blog-free-up-iphone-from-mac-or-pc.html` | `/blog-sort-iphone-photos-on-mac-or-pc.html` |
+| `/desktop-blog-compare-similar-photos-keep-the-best.html` | `/blog-find-duplicate-photos-on-mac-or-windows.html` |
+| `/desktop-blog-find-duplicate-photos-on-mac.html` | `/blog-find-duplicate-photos-on-mac-or-windows.html` |
+| `/desktop-blog-find-duplicate-photos-on-windows.html` | `/blog-find-duplicate-photos-on-mac-or-windows.html` |
 | `/desktop-blog-sort-photo-folder-external-drive.html` | `/blog-sort-photo-folder-external-drive.html` |
-| `/desktop-blog-sort-android-photos-on-mac.html` | `/blog-sort-android-photos-on-mac.html` |
-| `/desktop-blog-sort-android-photos-on-pc.html` | `/blog-sort-android-photos-on-pc.html` |
-| `/desktop-blog-free-up-android-from-mac-or-pc.html` | `/blog-free-up-android-from-mac-or-pc.html` |
+| `/desktop-blog-sort-android-photos-on-mac.html` | `/blog-sort-android-photos-on-mac-or-pc.html` |
+| `/desktop-blog-sort-android-photos-on-pc.html` | `/blog-sort-android-photos-on-mac-or-pc.html` |
+| `/desktop-blog-free-up-android-from-mac-or-pc.html` | `/blog-sort-android-photos-on-mac-or-pc.html` |
 
 La politique de confidentialité `https://tripsweep.idealy.ch/privacy.html` n'est pas redirigée : elle reste la page
 de TripSweep (et couvre encore PixCuller pour les versions installées qui y renvoient). PixCuller a la sienne sur

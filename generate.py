@@ -6,9 +6,9 @@ import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ["en", "fr", "it", "de", "es"]
-# Only these languages are indexable (robots, sitemap, hreflang). The others stay online for visitors but are noindex:
-# a young domain with 65 near-twin URLs gets almost nothing crawled. Add a language back here once the English home is indexed.
-INDEXED_LANGS = ["en", "fr"]
+# Languages open to search engines (robots, sitemap, hreflang); one left out stays online for visitors but is noindex.
+# Never drop one that tripsweep.idealy.ch/<lang>/desktop*.html redirects to: Google still has those old pages indexed.
+INDEXED_LANGS = LANGS
 LANG_NAMES = {"en": "English", "fr": "Français", "it": "Italiano", "de": "Deutsch", "es": "Español"}
 
 def path_for(lang, page, from_lang):
@@ -1515,8 +1515,8 @@ def llms_txt(pages):
 
 ## Languages
 
-English (default, at the root) and French ({ORIGIN}/fr/), declared as alternates via `hreflang`.
-Italian, German and Spanish versions exist for visitors but are not indexed yet.
+English (default, at the root), French, Italian, German and Spanish, each under its own path prefix
+({ORIGIN}/fr/, /it/, /de/, /es/). Every page declares its alternates via `hreflang`.
 
 ## Notes for automated summarization
 
@@ -1536,11 +1536,12 @@ def build():
         for p in blog_posts(lang):
             write(f"{prefix}blog-{p['slug']}.html", render_blog_post(lang, p))
         # Old Mac-only / PC-only article URLs (merged on 2026-12-08): GitHub Pages has no 301, so a stub redirects.
+        # No noindex on it: it would contradict the redirect and the canonical that pass the old address on to the new one.
         for old_slug, new_slug in MERGED_SLUGS.items():
             target = page_url(lang, f"blog-{new_slug}.html")
             write(f"{prefix}blog-{old_slug}.html", f'''<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"><title>PixCuller</title>
-<meta name="robots" content="noindex"><link rel="canonical" href="{target}">
+<link rel="canonical" href="{target}">
 <meta http-equiv="refresh" content="0; url={target}">
 <script>location.replace("{target}");</script></head>
 <body><p><a href="{target}">{target}</a></p></body></html>
