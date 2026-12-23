@@ -150,6 +150,15 @@ dict(slug="find-duplicate-photos-on-mac-or-windows",
       {shot:compare|Un gruppo di duplicati aperto nel confronto fianco a fianco, con la foto più nitida da tenere}
       <p><strong>4. Elimina in sicurezza.</strong> I file selezionati vanno nel Cestino (di Mac o di Windows): se cambi idea, «Ripristina» li rimette al loro posto.</p>
 
+      <h2>Quale tenere in un gruppo</h2>
+      <p>Con scatti quasi identici affiancati, giudicali in questo ordine:</p>
+      <ol>
+        <li><strong>Nitidezza.</strong> Ingrandisci gli occhi o il soggetto principale. Un soggetto sfocato è da scartare.</li>
+        <li><strong>Espressioni.</strong> Occhi aperti, sorrisi naturali, nessuno a metà di un battito di ciglia.</li>
+        <li><strong>Inquadratura.</strong> Niente di tagliato, uno sfondo pulito, l'orizzonte dritto.</li>
+        <li><strong>Momento.</strong> Se due scatti si equivalgono, tieni quello che sembra più vivo. Nel dubbio, tienine due.</li>
+      </ol>
+
       <h2>Da sapere</h2>
       <ul>
         <li>Sono supportati JPEG, HEIC, PNG, TIFF, WebP e file RAW (CR2, CR3, NEF, ARW, RAF, ORF, RW2, DNG), oltre ai video MOV e MP4. Su Windows, per le anteprime HEIC servono le Estensioni immagine HEIF gratuite di Microsoft.</li>
@@ -181,6 +190,20 @@ dict(slug="sort-photo-folder-external-drive",
 
       <h2>5. Elimina in sicurezza</h2>
       <p>I file confermati vanno nel Cestino su Mac o nel Cestino di Windows, quindi un errore si può annullare. Svuotalo quando sei sicuro.</p>
+
+      <h2>Perché un computer è più veloce di un telefono</h2>
+      <ul>
+        <li><strong>Più foto sullo schermo:</strong> decine di foto insieme invece di poche.</li>
+        <li><strong>Selezione precisa:</strong> con mouse e tastiera selezioni centinaia di foto in pochi secondi.</li>
+        <li><strong>Confronto vero:</strong> foto simili una accanto all'altra, a una dimensione in cui si vedono nitidezza ed espressioni.</li>
+      </ul>
+
+      <h2>Consigli per una lunga sessione</h2>
+      <ul>
+        <li>Procedi un viaggio alla volta, invece di scorrere tutta la libreria, ed elimina alla fine di ogni viaggio per vedere i progressi.</li>
+        <li>Nascondi i luoghi che non ti interessano (casa, lavoro) per far risaltare i viaggi veri, e filtra per dimensione per trovare i file pesanti.</li>
+        <li>Decidi in fretta: se due scatti si somigliano, tienine uno.</li>
+      </ul>
 
       <h2>Da sapere</h2>
       <ul>
@@ -219,6 +242,9 @@ dict(slug="sort-android-photos-on-mac-or-pc",
       <p><strong>3. Ordina un viaggio alla volta.</strong> La vista Viaggi raggruppa il rullino per data e luogo, con lo spazio occupato da ogni viaggio. Le foto simili hanno un badge: confrontane fino a sei fianco a fianco, tieni la migliore, seleziona le altre, insieme a screenshot e video pesanti.</p>
       {shot:trips|La vista Viaggi di PixCuller con il rullino del telefono Android raggruppato per viaggio}
       <p><strong>4. Elimina in sicurezza.</strong> Clicca Elimina e conferma. PixCuller elimina le foto direttamente tramite il cavo: l'eliminazione è immediata e definitiva sul telefono (le foto non passano dal suo cestino), ma per impostazione predefinita PixCuller conserva per 30 giorni una copia di ogni elemento eliminato sul tuo computer, in una cartella «PixCuller Trash» dentro Immagini, così puoi rimediare a un errore.</p>
+
+      <h2>Mi serve Google One?</h2>
+      <p>L'archiviazione nel cloud è un buon backup, ma conserva tutto, doppioni compresi. Se fai pulizia prima, ti serve meno spazio, sul telefono e nel cloud.</p>
 
       <h2>Da sapere</h2>
       <ul>

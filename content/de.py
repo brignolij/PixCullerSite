@@ -152,6 +152,15 @@ dict(slug="find-duplicate-photos-on-mac-or-windows",
       {shot:compare|Eine Gruppe ähnlicher Fotos in PixCuller: Bis zu sechs Aufnahmen stehen nebeneinander, das schärfste bleibt, der Rest ist markiert.}
       <p><strong>4. Sicher löschen.</strong> Markierte Dateien landen im Papierkorb, wo du sie wiederherstellen kannst, falls du es dir anders überlegst (am Mac mit „Zurücklegen“).</p>
 
+      <h2>Welches Foto einer Gruppe behalten?</h2>
+      <p>Wenn fast identische Aufnahmen nebeneinanderstehen, beurteile sie in dieser Reihenfolge:</p>
+      <ol>
+        <li><strong>Schärfe.</strong> Zoome auf die Augen oder das Hauptmotiv. Ein unscharfes Motiv scheidet aus.</li>
+        <li><strong>Ausdruck.</strong> Offene Augen, natürliches Lächeln, niemand blinzelt.</li>
+        <li><strong>Bildausschnitt.</strong> Nichts abgeschnitten, ein ruhiger Hintergrund, ein gerader Horizont.</li>
+        <li><strong>Moment.</strong> Sind zwei Aufnahmen gleich gut, behalte die lebendigere. Im Zweifel behalte zwei.</li>
+      </ol>
+
       <h2>Gut zu wissen</h2>
       <ul>
         <li>Unterstützt werden JPEG, HEIC, PNG, TIFF, WebP und RAW-Dateien (CR2, CR3, NEF, ARW, RAF, ORF, RW2, DNG) sowie MOV- und MP4-Videos. Für HEIC-Vorschaubilder braucht Windows die kostenlosen HEIF-Bilderweiterungen von Microsoft.</li>
@@ -183,6 +192,20 @@ dict(slug="sort-photo-folder-external-drive",
 
       <h2>5. Sicher löschen</h2>
       <p>Bestätigte Dateien landen im Papierkorb (am Mac wie unter Windows), ein Fehler lässt sich also rückgängig machen. Leere ihn erst, wenn du sicher bist.</p>
+
+      <h2>Warum ein Computer schneller ist als ein Telefon</h2>
+      <ul>
+        <li><strong>Mehr auf dem Bildschirm:</strong> Dutzende Fotos auf einmal statt einer Handvoll.</li>
+        <li><strong>Präzise Auswahl:</strong> Mit Maus und Tastatur wählst du Hunderte Fotos in Sekunden aus.</li>
+        <li><strong>Echter Vergleich:</strong> ähnliche Fotos nebeneinander, so groß, dass Schärfe und Ausdruck zu erkennen sind.</li>
+      </ul>
+
+      <h2>Tipps für eine lange Sitzung</h2>
+      <ul>
+        <li>Arbeite Reise für Reise, statt durch die ganze Mediathek zu scrollen, und lösche am Ende jeder Reise, damit du den Fortschritt siehst.</li>
+        <li>Blende Orte aus, die dich nicht interessieren (Zuhause, Arbeit), damit die echten Reisen auffallen, und filtere nach Größe, um große Dateien zu finden.</li>
+        <li>Entscheide schnell: Sehen zwei Aufnahmen gleich aus, behalte eine.</li>
+      </ul>
 
       <h2>Gut zu wissen</h2>
       <ul>
@@ -221,6 +244,9 @@ dict(slug="sort-android-photos-on-mac-or-pc",
       <p><strong>3. Vergleichen und markieren.</strong> Ähnliche Fotos tragen ein Abzeichen: Vergleiche bis zu sechs nebeneinander, behalte das beste und markiere den Rest, dazu Screenshots und große Videos.</p>
       {shot:compare|Der Vergleich in PixCuller: Sechs ähnliche Fotos des Android-Telefons stehen gleich groß nebeneinander, das beste bleibt und der Rest ist markiert.}
       <p><strong>4. Sicher löschen.</strong> Klicke auf „Löschen“ und bestätige. PixCuller löscht die Fotos direkt über das Kabel: Das Löschen ist auf dem Telefon sofort und endgültig (die Fotos landen nicht in seinem Papierkorb), aber standardmäßig bewahrt PixCuller 30 Tage lang eine Kopie jedes gelöschten Elements auf deinem Computer auf, in einem Ordner „PixCuller Trash“ im Ordner Bilder, sodass sich ein Fehler rückgängig machen lässt.</p>
+
+      <h2>Brauche ich Google One?</h2>
+      <p>Cloud-Speicher ist eine gute Sicherung, bewahrt aber alles auf, auch Duplikate. Wenn du zuerst aufräumst, brauchst du weniger Speicherplatz, auf dem Telefon und in der Cloud.</p>
 
       <h2>Gut zu wissen</h2>
       <ul>

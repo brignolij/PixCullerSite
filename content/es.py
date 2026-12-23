@@ -151,6 +151,15 @@ dict(slug="find-duplicate-photos-on-mac-or-windows",
       {shot:compare|Un grupo de fotos casi idénticas comparadas lado a lado en PixCuller}
       <p><strong>5. Borra con seguridad.</strong> Los archivos marcados van a la Papelera del Mac, donde « Recuperar » los devuelve si cambias de opinión, o a la Papelera de reciclaje de Windows, desde donde puedes restaurarlos.</p>
 
+      <h2>Cuál conservar de un grupo</h2>
+      <p>Con fotos casi idénticas lado a lado, valóralas en este orden:</p>
+      <ol>
+        <li><strong>Nitidez.</strong> Amplía los ojos o el sujeto principal. Un sujeto borroso queda descartado.</li>
+        <li><strong>Expresiones.</strong> Ojos abiertos, sonrisas naturales, nadie a medio parpadeo.</li>
+        <li><strong>Encuadre.</strong> Nada cortado, un fondo limpio, el horizonte recto.</li>
+        <li><strong>Momento.</strong> Si dos fotos están igualadas, quédate con la que parezca más viva. Si dudas, conserva dos.</li>
+      </ol>
+
       <h2>Conviene saber</h2>
       <ul>
         <li>Admite JPEG, HEIC, PNG, TIFF, WebP y archivos RAW (CR2, CR3, NEF, ARW, RAF, ORF, RW2, DNG), además de vídeos MOV y MP4. En Windows, las miniaturas HEIC requieren las Extensiones de imagen HEIF gratuitas de Microsoft.</li>
@@ -182,6 +191,20 @@ dict(slug="sort-photo-folder-external-drive",
 
       <h2>5. Borra con seguridad</h2>
       <p>Los archivos confirmados van a la Papelera en un Mac o a la Papelera de reciclaje en Windows, así que un error se puede deshacer. Vacíala cuando estés seguro.</p>
+
+      <h2>Por qué un ordenador es más rápido que un teléfono</h2>
+      <ul>
+        <li><strong>Más en pantalla:</strong> decenas de fotos a la vez en lugar de unas pocas.</li>
+        <li><strong>Selección precisa:</strong> con ratón y teclado seleccionas cientos de fotos en segundos.</li>
+        <li><strong>Comparación real:</strong> fotos parecidas una junto a otra, a un tamaño en el que se ven la nitidez y las expresiones.</li>
+      </ul>
+
+      <h2>Consejos para una sesión larga</h2>
+      <ul>
+        <li>Trabaja viaje a viaje, en lugar de recorrer toda la fototeca, y borra al final de cada viaje para ver tu progreso.</li>
+        <li>Oculta los lugares que no te interesan (casa, trabajo) para que destaquen los viajes de verdad, y filtra por tamaño para encontrar los archivos pesados.</li>
+        <li>Decide rápido: si dos fotos se parecen, quédate con una.</li>
+      </ul>
 
       <h2>Conviene saber</h2>
       <ul>
@@ -224,6 +247,9 @@ dict(slug="sort-android-photos-on-mac-or-pc",
       {shot:trips|Vista Viajes de PixCuller con las fotos del móvil Android agrupadas por viaje}
       <p><strong>4. Compara y marca.</strong> Las fotos parecidas llevan una insignia: abre hasta seis lado a lado, quédate con la mejor y marca el resto, junto con capturas de pantalla y vídeos grandes.</p>
       <p><strong>5. Borra con seguridad.</strong> Haz clic en Borrar y confirma. PixCuller borra las fotos directamente por el cable: el borrado es inmediato y definitivo en el móvil (las fotos no pasan por su papelera), pero por defecto PixCuller guarda durante 30 días una copia de cada elemento borrado en tu ordenador, en una carpeta « PixCuller Trash » dentro de Imágenes, de modo que un error se puede deshacer.</p>
+
+      <h2>¿Necesito Google One?</h2>
+      <p>El almacenamiento en la nube es una buena copia de seguridad, pero lo guarda todo, duplicados incluidos. Si limpias primero, necesitas menos espacio, en el móvil y en la nube.</p>
 
       <h2>Conviene saber</h2>
       <ul>

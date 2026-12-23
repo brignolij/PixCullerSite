@@ -310,6 +310,16 @@ DESKTOP = {
         ("🖥️", "Guarda in grande e confronta", "Le tue foto si aprono in grande sullo schermo. Foto simili, doppioni e raffiche vengono individuati per te: mostrane fino a sei affiancate e tieni la migliore."),
         ("🗑️", "Elimina", "Segna ciò che non vuoi più ed elimina centinaia di foto in un colpo solo, direttamente sul telefono."),
     ],
+    compare_h2="PixCuller, Foto e Acquisizione Immagine: le differenze",
+    compare_intro="Gli strumenti integrati nel computer importano le foto da un telefono e, in alcuni casi, le eliminano. Sono fatti per copiare, non per decidere cosa tenere: Foto importa una copia, mentre Acquisizione Immagine su Mac ed Esplora file su Windows mostrano i file in un unico elenco, senza raggrupparli per viaggio e senza confrontare gli scatti simili.",
+    compare_items=[
+        "<strong>Vedere prima di decidere:</strong> le foto del telefono si aprono in grande, a tutto schermo.",
+        "<strong>Confrontare:</strong> gli scatti simili sono raggruppati, fino a sei affiancati.",
+        "<strong>Eliminare sul telefono:</strong> in blocco, tramite il cavo USB, da un Mac o da un PC Windows (con Foto di iCloud disattivato su un iPhone).",
+        "<strong>Android su Mac o PC:</strong> allo stesso modo, senza installare nulla sul telefono. Android File Transfer di Google non è più mantenuto e si limita a copiare file.",
+        "<strong>Una copia di sicurezza:</strong> una copia di ogni foto eliminata resta 30 giorni sul tuo computer.",
+    ],
+    compare_end="Se vuoi solo copiare le foto, gli strumenti integrati bastano. PixCuller serve quando vuoi anche decidere cosa eliminare.",
     features_h2="Perché PixCuller",
     features=[
         ("🛟", "Un errore si rimedia", "Per impostazione predefinita, ogni foto eliminata resta 30 giorni in una cartella del tuo computer: puoi reimportarla."),
@@ -327,6 +337,23 @@ DESKTOP = {
     ],
     strip_link="Condizioni e dettagli nelle FAQ",
     also="Inoltre: le tue foto raggruppate per soggiorno, con lo spazio occupato da ciascuno.",
+    req_h2="Requisiti",
+    req_items=[
+        "<strong>Mac:</strong> un Mac con Apple Silicon. App firmata e notarizzata da Apple.",
+        "<strong>Windows:</strong> Windows 10 o 11, 64 bit (x64) o ARM64, dal Microsoft Store o in .zip. Lo .zip non è ancora firmato: SmartScreen può mostrare un avviso al primo avvio.",
+        "<strong>iPhone:</strong> un cavo USB. Per eliminare dal computer, Foto di iCloud deve essere disattivato sull'iPhone. Su Windows, installa l'app gratuita Apple Devices dal Microsoft Store.",
+        "<strong>Android:</strong> un cavo USB, con il telefono impostato su «Trasferimento file». Niente da installare sul telefono.",
+        "<strong>Prezzo:</strong> gratis. Nessun abbonamento, nessun acquisto in-app, nessun account.",
+    ],
+    quick_h2="Risposte rapide",
+    quick_items=[
+        ("L'eliminazione è definitiva?", "Sul telefono sì: le foto eliminate via USB non passano da «Eliminati di recente». Per questo, per impostazione predefinita, PixCuller conserva per 30 giorni una copia di ognuna sul tuo computer."),
+        ("E se Foto di iCloud è attivo?", "Puoi comunque guardare, ordinare e confrontare. Per eliminare dal computer, disattiva Foto di iCloud sull'iPhone, oppure elimina nell'app Foto dell'iPhone."),
+        ("Le mie foto originali vengono modificate?", "No. PixCuller legge le foto solo per mostrarle e confrontarle. L'unica modifica è l'eliminazione che confermi."),
+    ],
+    quick_link="Tutte le domande",
+    byline="Creato da {author}, sviluppatore indipendente in Svizzera · Pagina aggiornata il {date} · {releases}",
+    byline_releases="Versioni",
     footer_copy="© 2026 PixCuller. Sviluppato da Jeffrey Brignoli.",
     footer_privacy="Privacy", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
@@ -344,6 +371,16 @@ DESKTOP = {
         ("🖥️", "Groß ansehen und vergleichen", "Deine Fotos öffnen sich groß auf dem Bildschirm. Ähnliche Fotos, Duplikate und Serienbilder werden für dich erkannt: Zeige bis zu sechs nebeneinander an und behalte das beste."),
         ("🗑️", "Löschen", "Markiere, was du nicht mehr willst, und lösche Hunderte Fotos auf einmal, direkt auf dem Telefon."),
     ],
+    compare_h2="PixCuller, Fotos und Digitale Bilder: der Unterschied",
+    compare_intro="Die Bordmittel deines Computers importieren Fotos von einem Telefon und löschen sie in manchen Fällen auch. Sie sind zum Kopieren gemacht, nicht zum Entscheiden: Fotos importiert eine Kopie, während Digitale Bilder am Mac und der Datei-Explorer unter Windows die Dateien in einer langen Liste zeigen, ohne Gruppierung nach Reisen und ohne Vergleich ähnlicher Aufnahmen.",
+    compare_items=[
+        "<strong>Erst sehen, dann entscheiden:</strong> Die Fotos des Telefons öffnen sich groß, über den ganzen Bildschirm.",
+        "<strong>Vergleichen:</strong> Ähnliche Aufnahmen sind gruppiert, bis zu sechs nebeneinander.",
+        "<strong>Auf dem Telefon löschen:</strong> gesammelt über das USB-Kabel, vom Mac oder Windows-PC aus (mit ausgeschalteten iCloud-Fotos auf einem iPhone).",
+        "<strong>Android am Mac oder PC:</strong> genauso, ohne etwas auf dem Telefon zu installieren. Android File Transfer von Google wird nicht mehr gepflegt und kopiert nur Dateien.",
+        "<strong>Eine Sicherheitskopie:</strong> Eine Kopie jedes gelöschten Fotos bleibt 30 Tage auf deinem Computer.",
+    ],
+    compare_end="Wenn du deine Fotos nur kopieren willst, reichen die Bordmittel. PixCuller hilft dir, wenn du auch entscheiden willst, was gelöscht wird.",
     features_h2="Warum PixCuller",
     features=[
         ("🛟", "Ein Fehler lässt sich rückgängig machen", "Standardmäßig bleibt jedes gelöschte Foto 30 Tage in einem Ordner auf deinem Computer, du kannst es wieder importieren."),
@@ -361,6 +398,23 @@ DESKTOP = {
     ],
     strip_link="Bedingungen und Details in den FAQ",
     also="Außerdem: deine Fotos nach Reisen gruppiert, mit dem Platz, den jede belegt.",
+    req_h2="Voraussetzungen",
+    req_items=[
+        "<strong>Mac:</strong> ein Mac mit Apple Silicon. Signiert und von Apple notarisiert.",
+        "<strong>Windows:</strong> Windows 10 oder 11, 64 Bit (x64) oder ARM64, aus dem Microsoft Store oder als .zip. Die .zip-Datei ist noch nicht signiert, daher kann SmartScreen beim ersten Start warnen.",
+        "<strong>iPhone:</strong> ein USB-Kabel. Zum Löschen vom Computer aus müssen iCloud-Fotos auf dem iPhone ausgeschaltet sein. Unter Windows installierst du die kostenlose App Apple Devices aus dem Microsoft Store.",
+        "<strong>Android:</strong> ein USB-Kabel, das Telefon auf „Dateiübertragung“ gestellt. Auf dem Telefon muss nichts installiert werden.",
+        "<strong>Preis:</strong> kostenlos. Kein Abo, keine In-App-Käufe, kein Konto.",
+    ],
+    quick_h2="Kurze Antworten",
+    quick_items=[
+        ("Ist das Löschen endgültig?", "Auf dem Telefon ja: Per USB gelöschte Fotos landen nicht in „Zuletzt gelöscht“. Deshalb bewahrt PixCuller standardmäßig 30 Tage lang eine Kopie jedes Fotos auf deinem Computer auf."),
+        ("Was, wenn iCloud-Fotos eingeschaltet sind?", "Ansehen, sortieren und vergleichen geht trotzdem. Zum Löschen vom Computer aus schaltest du iCloud-Fotos auf dem iPhone aus oder löschst in der Fotos-App des iPhones."),
+        ("Werden meine Originalfotos verändert?", "Nein. PixCuller liest deine Fotos nur, um sie zu zeigen und zu vergleichen. Die einzige Änderung ist das Löschen, das du bestätigst."),
+    ],
+    quick_link="Alle Fragen",
+    byline="Von {author}, unabhängiger Entwickler in der Schweiz · Seite aktualisiert am {date} · {releases}",
+    byline_releases="Versionen",
     footer_copy="© 2026 PixCuller. Entwickelt von Jeffrey Brignoli.",
     footer_privacy="Datenschutz", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
@@ -378,6 +432,16 @@ DESKTOP = {
         ("🖥️", "Mira en grande y compara", "Tus fotos se abren en grande en la pantalla. Las fotos parecidas, los duplicados y las ráfagas se detectan por ti: muestra hasta seis una junto a otra y quédate con la mejor."),
         ("🗑️", "Borra", "Marca lo que ya no quieres y borra cientos de fotos de una vez, directamente en el teléfono."),
     ],
+    compare_h2="PixCuller, Fotos y Captura de Imagen: en qué se diferencian",
+    compare_intro="Las herramientas integradas en tu ordenador importan las fotos de un teléfono y, en algunos casos, las borran. Están hechas para copiar, no para decidir qué conservar: Fotos importa una copia, mientras que Captura de Imagen en Mac y el Explorador de archivos en Windows muestran los archivos en una sola lista, sin agruparlos por viaje ni comparar las fotos parecidas.",
+    compare_items=[
+        "<strong>Ver antes de decidir:</strong> las fotos del teléfono se abren en grande, a pantalla completa.",
+        "<strong>Comparar:</strong> las fotos parecidas están agrupadas, hasta seis lado a lado.",
+        "<strong>Borrar en el teléfono:</strong> en bloque, por el cable USB, desde un Mac o un PC con Windows (con Fotos en iCloud desactivado en un iPhone).",
+        "<strong>Android en Mac o PC:</strong> de la misma forma, sin instalar nada en el teléfono. Android File Transfer de Google ya no tiene mantenimiento y solo copia archivos.",
+        "<strong>Una copia de seguridad:</strong> una copia de cada foto borrada se queda 30 días en tu ordenador.",
+    ],
+    compare_end="Si solo quieres copiar tus fotos, las herramientas integradas bastan. PixCuller es para cuando también quieres decidir qué borrar.",
     features_h2="Por qué PixCuller",
     features=[
         ("🛟", "Un error se puede deshacer", "Por defecto, cada foto borrada se guarda 30 días en una carpeta de tu ordenador y puedes importarla de nuevo."),
@@ -395,6 +459,23 @@ DESKTOP = {
     ],
     strip_link="Condiciones y detalles en las FAQ",
     also="Además: tus fotos agrupadas por viaje, con el espacio que ocupa cada uno.",
+    req_h2="Requisitos",
+    req_items=[
+        "<strong>Mac:</strong> un Mac con Apple Silicon. App firmada y notarizada por Apple.",
+        "<strong>Windows:</strong> Windows 10 u 11, 64 bits (x64) o ARM64, desde Microsoft Store o en .zip. El .zip aún no está firmado, así que SmartScreen puede avisar en el primer inicio.",
+        "<strong>iPhone:</strong> un cable USB. Para borrar desde el ordenador, Fotos en iCloud debe estar desactivado en el iPhone. En Windows, instala la app gratuita Apple Devices desde Microsoft Store.",
+        "<strong>Android:</strong> un cable USB, con el teléfono en modo « Transferencia de archivos ». Nada que instalar en el teléfono.",
+        "<strong>Precio:</strong> gratis. Sin suscripción, sin compras integradas, sin cuenta.",
+    ],
+    quick_h2="Respuestas rápidas",
+    quick_items=[
+        ("¿El borrado es definitivo?", "En el teléfono, sí: las fotos borradas por USB no pasan por « Eliminados recientemente ». Por eso PixCuller guarda por defecto una copia de cada una en tu ordenador durante 30 días."),
+        ("¿Y si Fotos en iCloud está activado?", "Puedes ver, ordenar y comparar igualmente. Para borrar desde el ordenador, desactiva Fotos en iCloud en el iPhone o borra en la app Fotos del iPhone."),
+        ("¿Se modifican mis fotos originales?", "No. PixCuller solo lee tus fotos para mostrarlas y compararlas. El único cambio es el borrado que confirmas."),
+    ],
+    quick_link="Todas las preguntas",
+    byline="Hecho por {author}, desarrollador independiente en Suiza · Página actualizada el {date} · {releases}",
+    byline_releases="Versiones",
     footer_copy="© 2026 PixCuller. Desarrollado por Jeffrey Brignoli.",
     footer_privacy="Privacidad", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
@@ -916,8 +997,6 @@ def render_pixculler_home(lang):
             <p>{t[2]}</p>
           </div>
         </div>''' for i, t in enumerate(d["features"]))
-    # The languages without a requirements section say here what the price covers.
-    pricing_details = "" if "req_items" in d else f"<p>{PRICING[lang]['plans'][0][2]} {PRICING[lang]['note']}</p>"
     strip_html = "\n".join(f"        <p>{p}</p>" for p in d["strip_items"])
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -997,7 +1076,6 @@ def render_pixculler_home(lang):
       <div class="band-end-text">
         <h2>{PRICING[lang]['h2']}</h2>
         <p>{PRICING[lang]['intro']}</p>
-        {pricing_details}
         {render_downloads(lang, d)}
       </div>
     </section>
