@@ -2,9 +2,9 @@
 
 > PixCuller is a free desktop app for macOS and Windows that shows the photos of an iPhone
 > or Android phone, or of any folder on the computer, full size on a big screen so they can be
-> seen properly and sorted. It then helps with the rest: the library grouped by trip, similar
-> shots compared side by side (up to six at once) and hundreds of photos deleted in a few
-> clicks. It works 100% on-device: no photo, video, or location data is ever
+> seen properly and sorted: one click marks a photo for deletion, and all the marked photos are
+> deleted in one go after a confirmation. It also groups the library by trip
+> and shows similar shots side by side (up to six at once). It works 100% on-device: no photo, video, or location data is ever
 > collected, sent, or shared. It needs no other app.
 
 ## Pages

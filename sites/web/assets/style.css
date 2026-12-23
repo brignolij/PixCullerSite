@@ -486,6 +486,52 @@ nav.links > a[aria-current],
   letter-spacing: -0.01em;
 }
 
+/* ---- Marking and similar photos: a zoomed detail of a real screenshot each ---- */
+
+.sort-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 40px clamp(20px, 2.6vw, 36px);
+}
+
+.sort-shot {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 24px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.sort-shot img {
+  position: absolute;
+  max-width: none;
+  height: auto;
+}
+
+.sort-card h2 {
+  max-width: none;
+  margin: 0 0 10px;
+  font-size: clamp(24px, 2.6vw, 32px);
+}
+
+.sort-card p {
+  max-width: 36em;
+  margin: 0;
+  color: var(--text-muted);
+}
+
+/* Offsets are shares of the screenshot (1800 x 1205): where the detail starts. */
+.sort-marked img {
+  width: 230%;
+  translate: -16% -7.5%;
+}
+
+.sort-review img {
+  width: 147%;
+  translate: -0.8% -6.5%;
+}
+
 /* ---- Steps ---- */
 
 .steps {
@@ -927,6 +973,15 @@ footer .footer-links {
   margin: 40px 0;
 }
 
+/* The guide titles sit right under the page title: h2 for the outline, sized as a card title. */
+.blog-index .feature-card h2 {
+  max-width: none;
+  margin: 0 0 8px;
+  font-size: 21px;
+  letter-spacing: -0.012em;
+  line-height: 1.25;
+}
+
 .blog-index > p {
   max-width: 44em;
   color: var(--text-muted);
@@ -953,20 +1008,20 @@ footer .footer-links {
   font-size: 16px;
 }
 
-.feature-card h3 a {
+.feature-card :is(h2, h3) a {
   color: var(--text);
   text-decoration: none;
 }
 
 /* The whole card opens the guide. */
-.feature-card h3 a::after {
+.feature-card :is(h2, h3) a::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
 }
 
-.feature-card:hover h3 a {
+.feature-card:hover :is(h2, h3) a {
   color: var(--accent);
 }
 

@@ -33,7 +33,7 @@ FAQ_PIXCULLER = dict(
         ("What is PixCuller?",
          "PixCuller is a free desktop app for Mac and Windows that shows the photos of your phone, or of any folder, full size on your computer's big screen so you can see them properly and sort them. It then helps with the rest: photos grouped by trip, similar shots side by side, and bulk deletion of what is not worth keeping. It reads the camera roll of an iPhone or Android phone over a USB cable, or any folder of photos on your computer, and works 100% on-device."),
         ("How do I sort thousands of photos quickly?",
-         "Open the Trips view: your library is grouped by trip with the space each one takes, so you start with the heaviest. Inside a trip, mark photos in bulk, compare the similar ones side by side and keep the best shot of each group. Filters (single-day trips, excluded places like home or work, size) narrow things down."),
+         "Open the Trips view: your library is grouped by trip with the space each one takes, so you start with the heaviest. Inside a trip, mark the photos you don't want one by one or in bulk. Compare the similar ones side by side and keep the best shot of each group. Filters (single-day trips, excluded places like home or work, size) narrow things down."),
         ("How do I free up my iPhone storage from a Mac or PC?",
          "Plug in your iPhone by USB, open PixCuller, mark the trips and photos you no longer need, and confirm. PixCuller deletes them directly over the USB cable, from a Mac or a Windows PC, as long as iCloud Photos is off. The deletion is immediate and permanent on the iPhone, with a copy kept on your computer for 30 days by default."),
         ("Can I delete photos from my iPhone directly from my computer?",

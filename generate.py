@@ -173,11 +173,11 @@ def brand_html(lang):
 
 DESKTOP = {
 "en": dict(
-    title="PixCuller — view, sort and delete phone photos on Mac or PC",
-    desc="Plug your iPhone or Android phone into a Mac or PC, see its photos full size, compare similar shots and delete the rest over USB. Free, no account, 30-day undo.",
+    title="PixCuller — sort and delete phone photos on Mac or PC",
+    desc="See your iPhone or Android photos big on a Mac or PC, mark the ones you don't want and delete them all over USB. Free, no account, 30-day undo.",
     nav_features="Why PixCuller", nav_privacy="Privacy",
-    h1="See your iPhone photos big on your Mac or PC, then sort and delete them",
-    subtitle="PixCuller is a free app for Mac (Apple Silicon) and Windows. Connect your iPhone or Android phone with a USB cable and its camera roll opens full size on your computer screen, where you can really judge each shot. Similar photos are grouped so you can compare them side by side. Mark what you don't want and PixCuller deletes it on the phone itself, keeping a copy on your computer for 30 days. No account, nothing uploaded.",
+    h1="Sort your iPhone photos on your Mac or PC, big on the screen, and delete the ones you don't want",
+    subtitle="PixCuller is a free app for Mac (Apple Silicon) and Windows, made for sorting the photos on your phone. Connect your iPhone or Android phone with a USB cable: its photos open full size on your computer screen, and you decide one by one, keep or delete. Similar photos are grouped so you can compare them side by side. When you are done, PixCuller deletes everything you marked in one go, on the phone itself, keeping a copy on your computer for 30 days. No account, nothing uploaded.",
     trust="No account · Runs locally · Deleted photos kept 30 days",
     cta_download="Download free for Mac", cta_download_windows="Download free for Windows", dl_store="Microsoft Store (recommended)", dl_zip="Download the .zip",
     steps_h2="How it works",
@@ -235,11 +235,11 @@ DESKTOP = {
     footer_privacy="Privacy", footer_kofi="Ko-fi", footer_github="GitHub",
 ),
 "fr": dict(
-    title="PixCuller — voir, trier, supprimer les photos du téléphone sur Mac ou PC",
-    desc="Branchez votre iPhone ou Android à un Mac ou PC : photos en grand, photos similaires côte à côte, suppression par USB. Gratuit, sans compte, annulable 30 jours.",
+    title="PixCuller — trier et supprimer vos photos iPhone sur Mac ou PC",
+    desc="Voyez les photos de votre iPhone ou Android en grand sur Mac ou PC, marquez celles à supprimer et effacez-les d'un coup par USB. Gratuit, sans compte.",
     nav_features="Pourquoi PixCuller", nav_privacy="Confidentialité",
-    h1="Voyez les photos de votre iPhone en grand sur Mac ou PC, puis triez-les et supprimez-les",
-    subtitle="PixCuller est une application gratuite pour Mac (Apple Silicon) et Windows. Branchez votre iPhone ou votre téléphone Android avec un câble USB : sa pellicule s'ouvre en grand sur l'écran de votre ordinateur, où vous pouvez vraiment juger chaque photo. Les photos similaires sont regroupées pour les comparer côte à côte. Marquez ce dont vous ne voulez plus et PixCuller le supprime sur le téléphone lui-même, en gardant une copie sur votre ordinateur pendant 30 jours. Sans compte, rien n'est envoyé en ligne.",
+    h1="Triez les photos de votre iPhone sur Mac ou PC, en grand, et supprimez celles dont vous ne voulez plus",
+    subtitle="PixCuller est une application gratuite pour Mac (Apple Silicon) et Windows, faite pour trier les photos de votre téléphone. Branchez votre iPhone ou votre téléphone Android avec un câble USB : ses photos s'ouvrent en grand sur l'écran de votre ordinateur et vous décidez une par une, garder ou supprimer. Les photos similaires sont regroupées pour les comparer côte à côte. À la fin, PixCuller supprime d'un coup tout ce que vous avez marqué, sur le téléphone lui-même, en gardant une copie sur votre ordinateur pendant 30 jours. Sans compte, rien n'est envoyé en ligne.",
     trust="Sans compte · Fonctionne en local · Photos supprimées conservées 30 jours",
     cta_download="Télécharger gratuitement pour Mac", cta_download_windows="Télécharger gratuitement pour Windows", dl_store="Microsoft Store (recommandé)", dl_zip="Télécharger le .zip",
     steps_h2="Comment ça marche",
@@ -300,8 +300,8 @@ DESKTOP = {
     title="PixCuller — ordinare ed eliminare foto iPhone e Android su Mac o PC",
     desc="Guarda le foto di iPhone o Android in grande su Mac o PC e ordinale: foto simili affiancate, eliminazione in blocco via USB. Gratis, senza account.",
     nav_features="Perché PixCuller", nav_privacy="Privacy",
-    h1="Ordina e ripulisci le foto del tuo iPhone su un grande schermo.",
-    subtitle="Collega un cavo USB e guarda le foto del telefono in grande sullo schermo del computer, per giudicarle e ordinarle bene. PixCuller poi affianca le foto simili ed elimina ciò che contrassegni in pochi clic. Funziona anche con Android e con qualsiasi cartella.",
+    h1="Ordina le foto del tuo iPhone su Mac o PC, in grande, ed elimina quelle che non vuoi più",
+    subtitle="Collega un cavo USB: le foto del telefono si aprono in grande sullo schermo del computer e decidi una per una, tenere o eliminare. PixCuller affianca le foto simili per aiutarti a scegliere, poi elimina in un colpo solo tutto ciò che hai contrassegnato. Funziona anche con Android e con qualsiasi cartella.",
     trust="Nessun account · Funziona in locale · Foto eliminate conservate 30 giorni",
     cta_download="Scarica gratis per Mac", cta_download_windows="Scarica gratis per Windows", dl_store="Microsoft Store (consigliato)", dl_zip="Scarica lo .zip",
     steps_h2="Come funziona",
@@ -334,8 +334,8 @@ DESKTOP = {
     title="PixCuller — iPhone- & Android-Fotos am Mac oder PC sortieren und löschen",
     desc="Sieh dir iPhone- oder Android-Fotos groß am Mac oder PC an und sortiere sie: ähnliche Fotos nebeneinander, gesammelt per USB löschen. Kostenlos.",
     nav_features="Warum PixCuller", nav_privacy="Datenschutz",
-    h1="Sortiere und räume deine iPhone-Fotos auf dem großen Bildschirm auf.",
-    subtitle="USB-Kabel anschließen und die Fotos deines Telefons groß auf dem Computerbildschirm ansehen, um sie richtig zu beurteilen und zu sortieren. PixCuller stellt danach ähnliche Fotos nebeneinander und löscht mit wenigen Klicks, was du markierst. Funktioniert auch mit Android und jedem Ordner.",
+    h1="Sortiere deine iPhone-Fotos am Mac oder PC, groß auf dem Bildschirm, und lösche, was du nicht mehr willst",
+    subtitle="USB-Kabel anschließen: Die Fotos deines Telefons öffnen sich groß auf dem Computerbildschirm, und du entscheidest Foto für Foto, behalten oder löschen. PixCuller stellt ähnliche Fotos nebeneinander, damit die Wahl leichter fällt, und löscht am Ende alles Markierte auf einmal. Funktioniert auch mit Android und jedem Ordner.",
     trust="Kein Konto · Läuft lokal · Gelöschte Fotos 30 Tage aufbewahrt",
     cta_download="Kostenlos für Mac herunterladen", cta_download_windows="Kostenlos für Windows herunterladen", dl_store="Microsoft Store (empfohlen)", dl_zip=".zip herunterladen",
     steps_h2="So funktioniert's",
@@ -368,8 +368,8 @@ DESKTOP = {
     title="PixCuller — ordenar y borrar fotos de iPhone y Android en Mac o PC",
     desc="Mira las fotos de tu iPhone o Android en grande en tu Mac o PC y ordénalas: fotos parecidas lado a lado, borrado en bloque por USB. Gratis, sin cuenta.",
     nav_features="Por qué PixCuller", nav_privacy="Privacidad",
-    h1="Ordena y limpia las fotos de tu iPhone en una pantalla grande.",
-    subtitle="Conecta un cable USB y mira las fotos del móvil en grande en la pantalla del ordenador, para juzgarlas y ordenarlas bien. PixCuller después pone las fotos parecidas lado a lado y borra lo que marques en pocos clics. También funciona con Android y con cualquier carpeta.",
+    h1="Ordena las fotos de tu iPhone en tu Mac o PC, en grande, y elimina las que ya no quieres",
+    subtitle="Conecta un cable USB: las fotos del móvil se abren en grande en la pantalla del ordenador y decides una por una, conservar o eliminar. PixCuller pone las fotos parecidas lado a lado para ayudarte a elegir y al final borra de una vez todo lo que has marcado. También funciona con Android y con cualquier carpeta.",
     trust="Sin cuenta · Funciona en local · Fotos borradas guardadas 30 días",
     cta_download="Descargar gratis para Mac", cta_download_windows="Descargar gratis para Windows", dl_store="Microsoft Store (recomendado)", dl_zip="Descargar el .zip",
     steps_h2="Cómo funciona",
@@ -693,7 +693,7 @@ PRICING = {
 SHOTS = {
 "en": dict(
     h2="A look at the app",
-    grid_alt="PixCuller showing the photos of an iPhone connected by USB, with badges on the similar ones",
+    marked_alt="PixCuller showing an iPhone's photos day by day: four of them are dimmed and labelled “To delete”",
     items=[
         ("backups", "Photos already saved on your computer get a green frame: add your backup folders and PixCuller finds the identical copies."),
         ("search", "Search by place, country or date, offline: the place comes from the photos' GPS."),
@@ -704,7 +704,7 @@ SHOTS = {
 ),
 "fr": dict(
     h2="Un aperçu de l'app",
-    grid_alt="PixCuller affichant les photos d'un iPhone branché en USB, avec des pastilles sur les photos similaires",
+    marked_alt="PixCuller affiche les photos d'un iPhone jour par jour : quatre sont assombries avec l'étiquette « À supprimer »",
     items=[
         ("backups", "Les photos déjà sauvegardées sur votre ordinateur sont encadrées de vert : ajoutez vos dossiers de sauvegarde, PixCuller retrouve les copies identiques."),
         ("search", "Cherchez par lieu, pays ou date, hors ligne : le lieu vient du GPS des photos."),
@@ -715,7 +715,7 @@ SHOTS = {
 ),
 "it": dict(
     h2="Uno sguardo all'app",
-    grid_alt="PixCuller con le foto di un iPhone collegato via USB e i badge sulle foto simili",
+    marked_alt="PixCuller mostra le foto di un iPhone giorno per giorno: quattro sono scurite con l'etichetta «Da eliminare»",
     items=[
         ("backups", "Le foto già salvate sul computer hanno una cornice verde: aggiungi le tue cartelle di backup e PixCuller trova le copie identiche."),
         ("search", "Cerca per luogo, paese o data, offline: il luogo viene dal GPS delle foto."),
@@ -726,7 +726,7 @@ SHOTS = {
 ),
 "de": dict(
     h2="Ein Blick in die App",
-    grid_alt="PixCuller zeigt die Fotos eines per USB verbundenen iPhones mit Markierungen an ähnlichen Fotos",
+    marked_alt="PixCuller zeigt die Fotos eines iPhones Tag für Tag: vier sind abgedunkelt und mit „Zu löschen“ beschriftet",
     items=[
         ("backups", "Auf dem Computer schon gesicherte Fotos bekommen einen grünen Rahmen: Sicherungsordner hinzufügen, PixCuller findet die identischen Kopien."),
         ("search", "Suche nach Ort, Land oder Datum, offline: Der Ort stammt aus dem GPS der Fotos."),
@@ -737,7 +737,7 @@ SHOTS = {
 ),
 "es": dict(
     h2="Un vistazo a la app",
-    grid_alt="PixCuller mostrando las fotos de un iPhone conectado por USB, con insignias en las fotos similares",
+    marked_alt="PixCuller muestra las fotos de un iPhone día a día: cuatro están oscurecidas con la etiqueta «Para eliminar»",
     items=[
         ("backups", "Las fotos ya guardadas en tu ordenador se enmarcan en verde: añade tus carpetas de copia y PixCuller encuentra las copias idénticas."),
         ("search", "Busca por lugar, país o fecha, sin conexión: el lugar viene del GPS de las fotos."),
@@ -852,6 +852,33 @@ def render_strip(lang):
         for i, n in enumerate(HERO_PHOTOS, 1))
     return f'<div class="strip glass" data-lens hidden>{thumbs}</div>'
 
+# The app's two main gestures: marking photos in the grid, and similar photos found for you.
+SORT = {
+"en": [("Mark what you don't want", "Click the bin on a photo to mark it for deletion. Nothing is erased yet: you look over the marked photos, confirm, and they all go in one go."),
+       ("Similar photos, found for you", "PixCuller groups the shots that look alike and puts a star on the best one. Compare them side by side, keep your favourite and mark the rest.")],
+"fr": [("Marquez ce que vous ne voulez plus", "Un clic sur la corbeille d'une photo la marque à supprimer. Rien n'est encore effacé : vous revoyez les photos marquées, vous confirmez, et elles partent toutes d'un coup."),
+       ("Les photos similaires, repérées pour vous", "PixCuller regroupe les photos qui se ressemblent et met une étoile sur la meilleure. Comparez-les côte à côte, gardez celle que vous préférez et marquez les autres.")],
+"it": [("Segna ciò che non vuoi più", "Un clic sul cestino di una foto la segna da eliminare. Non viene ancora cancellato nulla: rivedi le foto segnate, confermi e spariscono tutte in un colpo solo."),
+       ("Le foto simili, trovate per te", "PixCuller raggruppa le foto che si assomigliano e mette una stella sulla migliore. Confrontale affiancate, tieni quella che preferisci e segna le altre.")],
+"de": [("Markiere, was du nicht mehr willst", "Ein Klick auf den Papierkorb eines Fotos markiert es zum Löschen. Noch wird nichts gelöscht: Du siehst dir die markierten Fotos an, bestätigst, und alle verschwinden auf einmal."),
+       ("Ähnliche Fotos, für dich gefunden", "PixCuller gruppiert Fotos, die sich ähneln, und gibt dem besten einen Stern. Vergleiche sie nebeneinander, behalte deinen Favoriten und markiere den Rest.")],
+"es": [("Marca lo que ya no quieres", "Un clic en la papelera de una foto la marca para eliminar. Todavía no se borra nada: repasas las fotos marcadas, confirmas y desaparecen todas de una vez."),
+       ("Las fotos parecidas, encontradas por ti", "PixCuller agrupa las fotos que se parecen y pone una estrella en la mejor. Compáralas lado a lado, conserva la que prefieras y marca el resto.")],
+}
+
+def render_sort(lang):
+    """Two cards with a zoomed detail of a real screenshot each: marked photos in the grid, a group of similar photos."""
+    cards = "\n".join(f'''        <div class="sort-card">
+          <div class="sort-shot sort-{key}">{render_shot(lang, key, "")}</div>
+          <h2>{h}</h2>
+          <p>{p}</p>
+        </div>''' for key, (h, p) in zip(("marked", "review"), SORT[lang]))
+    return f'''      <section id="sort" class="sort-cards">
+{cards}
+      </section>
+
+'''
+
 def render_downloads(lang, d):
     return f'''<div class="cta-row">
         <a class="btn btn-primary" href="{PIXCULLER_DOWNLOAD_URL}" rel="noopener">{d['cta_download']}</a>
@@ -924,8 +951,8 @@ def render_pixculler_home(lang):
 
     <div class="wrap">
       <div class="hero-shot">
-        <a class="window-frame" href="{a(f'assets/screenshots/pixculler-iphone-{lang}-light.jpg')}" target="_blank" rel="noopener">
-          {render_shot(lang, 'iphone', SHOTS[lang]['grid_alt'], lazy=False)}
+        <a class="window-frame" href="{a(f'assets/screenshots/pixculler-marked-{lang}-light.jpg')}" target="_blank" rel="noopener">
+          {render_shot(lang, 'marked', SHOTS[lang]['marked_alt'], lazy=False)}
         </a>
         <img class="iphone-frame" src="{a('assets/screenshots/iphone-frame.webp')}" width="520" height="1098" alt="" />
       </div>
@@ -933,7 +960,7 @@ def render_pixculler_home(lang):
         {d['subtitle']}
       </p>
 
-      <section id="connexion">
+{render_sort(lang)}      <section id="connexion">
         <h2>{d['steps_h2']}</h2>
         <div class="steps">
 {steps_html}
@@ -1147,7 +1174,7 @@ def blog_posts(lang):
 def blog_cards(lang):
     return "\n".join(
         f'''        <div class="feature-card">
-          <h3><a href="{path_for(lang, f"blog-{p['slug']}.html", lang)}">{p['h1']}</a></h3>
+          <h2><a href="{path_for(lang, f"blog-{p['slug']}.html", lang)}">{p['h1']}</a></h2>
           <p>{p['desc']}</p>
         </div>''' for p in blog_posts(lang)
     )
@@ -1230,6 +1257,7 @@ def home_graph_ld(lang, desc):
         "softwareRequirements": "Mac with Apple Silicon, or Windows 10/11 (64-bit or ARM64)",
         "featureList": [
             "Shows the photos of an iPhone, an Android phone or any folder full size on the computer's big screen, to see and sort them properly",
+            "Marks photos for deletion in one click, then deletes them all after a confirmation",
             "Groups the library by trip, with the space each trip takes",
             "Shows similar photos and duplicates side by side (up to six at once)",
             "Deletes marked photos over a USB cable, keeping a copy on the computer for 30 days by default",
@@ -1397,7 +1425,7 @@ def render_blog_post(lang, p):
 
 # Real last-change date per page (git date of the last commit that touched the page). Update a date only when
 # the page text really changes, never on a plain rebuild.
-PAGE_DATES = {"about.html": "2026-12-08", "index.html": "2026-12-14", "faq.html": "2026-12-08", "blog.html": "2026-12-14", "privacy.html": "2026-11-17"}
+PAGE_DATES = {"about.html": "2026-12-08", "index.html": "2026-12-23", "faq.html": "2026-12-23", "blog.html": "2026-12-14", "privacy.html": "2026-11-17"}
 
 # Per-article (published, modified). Never tie these to LASTMOD: a date that moves on every rebuild reads
 # as fake freshness to search engines. Bump "modified" only when an article's text really changes.
@@ -1451,9 +1479,9 @@ ROBOTS = "User-agent: *\nAllow: /\n\n" + "\n".join(
 
 LLMS_SUMMARY = '''> PixCuller is a free desktop app for macOS and Windows that shows the photos of an iPhone
 > or Android phone, or of any folder on the computer, full size on a big screen so they can be
-> seen properly and sorted. It then helps with the rest: the library grouped by trip, similar
-> shots compared side by side (up to six at once) and hundreds of photos deleted in a few
-> clicks. It works 100% on-device: no photo, video, or location data is ever
+> seen properly and sorted: one click marks a photo for deletion, and all the marked photos are
+> deleted in one go after a confirmation. It also groups the library by trip
+> and shows similar shots side by side (up to six at once). It works 100% on-device: no photo, video, or location data is ever
 > collected, sent, or shared. It needs no other app.'''
 
 def llms_pages():
